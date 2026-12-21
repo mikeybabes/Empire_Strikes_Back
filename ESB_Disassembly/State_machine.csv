@@ -1,0 +1,78 @@
+﻿ID,Table word,Handler,Name,Note
+$00,L0:$6239,L0:$6360,State_Boot,State $00. 
+$01,L0:$623B,L0:$63E5,State_AttractInit,State $01. 
+$02,L0:$623D,L0:$6445,State_AttractFrame,State $02. 
+$03,L0:$623F,L0:$6538,State_AttractPage3Init,State $03. 
+$04,L0:$6241,L0:$6559,State_AttractPage3,State $04. 
+$05,L0:$6243,L0:$6481,State_AttractPage5Init,State $05. 
+$06,L0:$6245,L0:$64A3,State_AttractPage5,State $06. 
+$07,L0:$6247,L0:$6671,State_AttractPage7Init,State $07. 
+$08,L0:$6249,L0:$668D,State_AttractPage7,State $08. 
+$09,L0:$624B,L0:$66E9,State_AttractPage9Init,State $09. 
+$0A,L0:$624D,L0:$6713,State_AttractPage9,State $0A. 
+$0B,L0:$624F,L0:$677B,State_SelectCue,State $0B. 
+$0C,L0:$6251,L0:$6786,State_NewGame,State $0C. 
+$0D,L0:$6253,L0:$681A,State_SelectInit,State $0D. 
+$0E,L0:$6255,L0:$6856,State_SelectFrame,State $0E. Timeout at 256 selects index zero. Five target centres precede the code.
+$0F,L0:$6257,L0:$6980,State_LaunchInit,State $0F. 
+$10,L0:$6259,L0:$6999,State_LaunchWait,State $10. 
+$11,L0:$625B,L0:$69B0,State_AdvanceInit,State $11. 
+$12,L0:$625D,L0:$69F9,State_AdvanceFrame,State $12. Advanced restart. Expiry at $0200 returns to attract.
+$13,L0:$625F,L0:$67DA,State_FlightInit,State $13. 
+$14,L0:$6261,L0:$6815,State_ToWave,State $14. 
+$15,L0:$6263,L0:$6B55,State_WaveSetup,State $15. Increment the byte before limiting the display to 99. Index $FF therefore displays zero.
+$16,L0:$6265,L0:$6B8A,State_ToProbes,State $16. 
+$17,L0:$6267,L0:$6B8F,State_ProbeSetup,State $17. 
+$18,L0:$6269,L0:$6C0B,State_ProbeIntro,State $18. 
+$19,L0:$626B,L0:$6C3C,State_ProbeDifficulty,"State $19. Double the probe index, add base, fold at 32. See also $6CA4."
+$1A,L0:$626D,L0:$6C5F,State_ProbePlay,State $1A. 
+$1B,L0:$626F,L0:$6CF3,State_SignalFull,State $1B. Wave one uses a fixed cue. Later waves select through $6CEB.
+$1C,L0:$6271,L0:$6D2B,State_SignalPlay,State $1C. 
+$1D,L0:$6273,L0:$6D6A,State_ProbeExitInit,State $1D. 
+$1E,L0:$6275,L0:$6D73,State_ProbeExit,State $1E. 
+$1F,L0:$6277,L0:$6DBF,State_WalkerSetup,State $1F. Phase 1 copies the walker quota. Follow state $46 to the generator.
+$20,L0:$6279,L0:$6E44,State_WalkerPlay,State $20. 
+$21,L0:$627B,L0:$6EB0,State_WalkerEndInit,State $21. 
+$22,L0:$627D,L0:$6EC3,State_WalkerEnd,State $22. 
+$23,L0:$627F,L0:$6F08,State_EvacuateInit,State $23. 
+$24,L0:$6281,L0:$6F16,State_Evacuate,State $24. 
+$25,L0:$6283,L0:$6F56,State_TieSetup,State $25. Phase 2 starts the Falcon encounter.
+$26,L0:$6285,L0:$6FC4,State_TieIntro,State $26. 
+$27,L0:$6287,L0:$7023,State_TieBegin,State $27. 
+$28,L0:$6289,L0:$7025,State_TiePlay,State $28. 
+$29,L0:$628B,L0:$7071,State_TieExitInit,State $29. 
+$2A,L0:$628D,L0:$707A,State_TieExit,State $2A. 
+$2B,L0:$628F,L0:$70BD,State_RockSetup,State $2B. Phase 3 retains the previous cannon records. Rock setup only resets rock slots.
+$2C,L0:$6291,L0:$713E,State_RockPlay,State $2C. Still calls the shared shot updater at $7147. New launches cease before the exit.
+$2D,L0:$6293,L0:$71CB,State_RockExitInit,"State $2D. Award a letter through $81E4. No independent 5,000 point award here."
+$2E,L0:$6295,L0:$71D9,State_RockExit,State $2E. 
+$2F,L0:$6297,L0:$7229,State_ToTally,State $2F. States $2F and $30 share this entry and fall through to $31.
+$30,L0:$6299,L0:$7229,State_ToTally,State $2F. States $2F and $30 share this entry and fall through to $31.
+$31,L0:$629B,L0:$722D,State_TallyInit,"State $31. Awards 2,500, then increments the state."
+$32,L0:$629D,L0:$7243,State_TallyFrame,State $32. At count 64 apply any opening bonus. Count 128 clears the flag.
+$33,L0:$629F,L0:$7274,State_WaveComplete,"State $33. Increment all four targets up to 90. Save wave and BCD score, then fall through into $34."
+$34,L0:$62A1,L0:$72C4,State_NextWave,State $34. Use the outgoing index. For 0..2 increment the step and add it to base. Return to $15.
+$35,L0:$62A3,L0:$72E4,State_ProbeDefeatInit,State $35. 
+$36,L0:$62A5,L0:$72F6,State_ProbeDefeat,State $36. 
+$37,L0:$62A7,L0:$731F,State_WalkerDefeatInit,State $37. 
+$38,L0:$62A9,L0:$7331,State_WalkerDefeat,State $38. 
+$39,L0:$62AB,L0:$735A,State_TieDefeatInit,State $39. 
+$3A,L0:$62AD,L0:$736C,State_TieDefeat,State $3A. 
+$3B,L0:$62AF,L0:$73AA,State_RockDefeatInit,State $3B. 
+$3C,L0:$62B1,L0:$73C1,State_RockDefeat,State $3C. 
+$3D,L0:$62B3,L0:$73FC,State_OtherDefeatInit,State $3D. 
+$3E,L0:$62B5,L0:$740E,State_OtherDefeat,State $3E. 
+$3F,L0:$62B7,L0:$7434,State_EndPlay,State $3F. 
+$40,L0:$62B9,L0:$7439,State_Qualify,"State $40. Validate, then insert via L1. Branch to $41 if an entry exists. Otherwise test restart eligibility."
+$41,L0:$62BB,L0:$749C,State_NameInit,State $41. Prepare the roster screen and start sound $31.
+$42,L0:$62BD,L0:$74BC,State_NameEntry,"State $42. Draw via $60F6, accept input via $6108. Timeout at 640 cancels the pending pointer."
+$43,L0:$62BF,L0:$751F,State_TrainingInit,State $43. 
+$44,L0:$62C1,L0:$7542,State_Training,"State $44. On completion or 400 ticks, dispatch by phase through $757B. Clear damage and training guard."
+$45,L0:$62C3,L0:$6BB8,State_ProbeWorld,State $45. 
+$46,L0:$62C5,L0:$6DE5,State_WalkerWorld,State $46. 
+$47,L0:$62C7,L0:$6F7A,State_TieWorld,State $47. 
+$48,L0:$62C9,L0:$70E3,State_RockWorld,State $48. 
+$49,L0:$62CB,L0:$75D2,State_ServiceInit,State $49. 
+$4A,L0:$62CD,L0:$75E1,State_ServiceFrame,State $4A. 
+$4B,L0:$62CF,L0:$7603,State_OptionInit,State $4B. 
+$4C,L0:$62D1,L0:$7619,State_OptionFrame,State $4C. 

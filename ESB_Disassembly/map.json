@@ -1,0 +1,6620 @@
+{
+ "segments": [
+  [
+   12288,
+   4096,
+   "VROM",
+   "fcf2d9374f738e391598c078c6e907ce03cfed388d68eacff34305920c7aabfb"
+  ],
+  [
+   17152,
+   1280,
+   "IO",
+   null
+  ],
+  [
+   18432,
+   6144,
+   "RAM",
+   null
+  ],
+  [
+   24576,
+   8192,
+   "BANK1_P0",
+   "142c631aace869a329e9646351e94f6719839e7a4c4d469d9be23c4a67af7819"
+  ],
+  [
+   32768,
+   8192,
+   "SLAP_B0",
+   "84e0d1b994db2c16e50e7bad44c8078279736ef11fec580c689f7a3bf3f10cdd"
+  ],
+  [
+   40960,
+   24576,
+   "BANK2_P0",
+   "2c0276d2e6af6d6d8b59780feaffdb9631bcea0399cd7a1aee8c702d2bce7952"
+  ],
+  [
+   90112,
+   8192,
+   "BANK1_P1",
+   "d66873bbf19e9fe40f3ade9ed68a9940312aedf0b0fde07da7d352a668c6f457"
+  ],
+  [
+   98304,
+   8192,
+   "SLAP_B1",
+   "506c44a80d12c190c3052ba477e78127c27afc83ab92e305db63884871d92abe"
+  ],
+  [
+   106496,
+   24576,
+   "BANK2_P1",
+   "7522c14f9685ada0fd1d8fd6f800487e064d6c5e7c9d98d20bd37b13e4257398"
+  ],
+  [
+   163840,
+   8192,
+   "SLAP_B2",
+   "6dd09d0289b0e6bcc19b23a0773c44f30e81a92a2d43c39c7eac0beb3938027d"
+  ],
+  [
+   229376,
+   8192,
+   "SLAP_B3",
+   "557a62c227c05fb5b41c3741834d3aa2b62a803bbd75d5928ccc4f35702a5012"
+  ]
+ ],
+ "symbols": [
+  [
+   12288,
+   "VECTOR_ROM",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   13994,
+   "AVG_ProbeShot_0",
+   "Probe projectile AVG shot variant 0. Vector data.",
+   "avg"
+  ],
+  [
+   14128,
+   "AVG_ProbeShot_1",
+   "Probe projectile AVG shot variant 1. Vector data.",
+   "avg"
+  ],
+  [
+   14260,
+   "AVG_ProbeShot_2",
+   "Probe projectile AVG shot variant 2. Vector data.",
+   "avg"
+  ],
+  [
+   14392,
+   "AVG_ProbeShot_3",
+   "Probe projectile AVG shot variant 3. Vector data.",
+   "avg"
+  ],
+  [
+   14526,
+   "AVG_ProbeDetail_0",
+   "Probe projectile AVG detail variant 0. Vector data.",
+   "avg"
+  ],
+  [
+   14562,
+   "AVG_ProbeDetail_1",
+   "Probe projectile AVG detail variant 1. Vector data.",
+   "avg"
+  ],
+  [
+   14598,
+   "AVG_ProbeDetail_2",
+   "Probe projectile AVG detail variant 2. Vector data.",
+   "avg"
+  ],
+  [
+   14634,
+   "AVG_ProbeDetail_3",
+   "Probe projectile AVG detail variant 3. Vector data.",
+   "avg"
+  ],
+  [
+   14670,
+   "AVG_ProbeBurst_0",
+   "Probe projectile AVG burst variant 0. Vector data.",
+   "avg"
+  ],
+  [
+   14700,
+   "AVG_ProbeBurst_1",
+   "Probe projectile AVG burst variant 1. Vector data.",
+   "avg"
+  ],
+  [
+   14730,
+   "AVG_ProbeBurst_2",
+   "Probe projectile AVG burst variant 2. Vector data.",
+   "avg"
+  ],
+  [
+   14760,
+   "AVG_ProbeBurst_3",
+   "Probe projectile AVG burst variant 3. Vector data.",
+   "avg"
+  ],
+  [
+   17152,
+   "IN0",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17184,
+   "IN1",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17216,
+   "OPT0",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17248,
+   "OPT1",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17280,
+   "ADC",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17408,
+   "SOUND_LATCH",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17409,
+   "MAIN_READY",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17664,
+   "NVRAM",
+   "X2212 nonvolatile RAM",
+   "io"
+  ],
+  [
+   17920,
+   "AVG_GO",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17952,
+   "AVG_RESET",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   17984,
+   "WATCHDOG",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18016,
+   "IRQ_ACK",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18048,
+   "OUTLATCH",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18052,
+   "ROM_LATCH",
+   "Main program page select.",
+   "ram"
+  ],
+  [
+   18080,
+   "NVRAM_STORE",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18112,
+   "ADC_START",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18144,
+   "SOUND_RESET",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18176,
+   "MATH_PC",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18179,
+   "PRNG",
+   "Original hardware symbol.",
+   "io"
+  ],
+  [
+   18432,
+   "CPU_RAM",
+   "Original hardware symbol.",
+   "ram"
+  ],
+  [
+   18453,
+   "ESB_Credits",
+   "Credit balance.",
+   "ram"
+  ],
+  [
+   18482,
+   "ESB_InputEvent",
+   "Latched input event. See B3 $9561.",
+   "ram"
+  ],
+  [
+   18504,
+   "ESB_State",
+   "Current state ID. L0 $6229 bounds it against $4D.",
+   "ram"
+  ],
+  [
+   18505,
+   "ESB_FrameClock",
+   "Two-byte counter. The rollover path sets the high byte to $80.",
+   "ram"
+  ],
+  [
+   18524,
+   "ESB_Score",
+   "Four packed BCD bytes, most significant first.",
+   "ram"
+  ],
+  [
+   18528,
+   "ESB_Shields",
+   "Signed loss check. Zero remains playable until the next loss.",
+   "ram"
+  ],
+  [
+   18538,
+   "ESB_YokeY",
+   "Vertical control, 8.8 fixed point.",
+   "ram"
+  ],
+  [
+   18547,
+   "ESB_YokeX",
+   "Horizontal control, 8.8 fixed point.",
+   "ram"
+  ],
+  [
+   18552,
+   "ESB_SightA",
+   "First signed sight word.",
+   "ram"
+  ],
+  [
+   18554,
+   "ESB_SightB",
+   "Second signed sight word.",
+   "ram"
+  ],
+  [
+   18570,
+   "ESB_DamagePending",
+   "Latched damage request.",
+   "ram"
+  ],
+  [
+   18571,
+   "ESB_DamageFade",
+   "Prevents repeated shield loss during the flash.",
+   "ram"
+  ],
+  [
+   18587,
+   "ESB_TriggerEvents",
+   "Button events consumed by the current state.",
+   "ram"
+  ],
+  [
+   18595,
+   "ESB_ShotAimA",
+   "Retained sight word from the accepted shot.",
+   "ram"
+  ],
+  [
+   18597,
+   "ESB_ShotAimB",
+   "Companion word. Aim persists across beam updates.",
+   "ram"
+  ],
+  [
+   18599,
+   "ESB_BeamTicks",
+   "Eight update countdown.",
+   "ram"
+  ],
+  [
+   18604,
+   "ESB_BeamActive",
+   "Copy of the pre-decrement beam count.",
+   "ram"
+  ],
+  [
+   18605,
+   "ESB_BeamCancel",
+   "Beam cancellation control.",
+   "ram"
+  ],
+  [
+   18618,
+   "VectorX",
+   "Previous projected vector coordinate.",
+   "ram"
+  ],
+  [
+   18620,
+   "VectorY",
+   "Companion vector coordinate.",
+   "ram"
+  ],
+  [
+   18688,
+   "ESB_EnemyShots",
+   "Six records, eight bytes each. Active field at offset 3.",
+   "ram"
+  ],
+  [
+   18786,
+   "ESB_Fragments",
+   "Eight records of 14 bytes. Type +12, life +13.",
+   "ram"
+  ],
+  [
+   18898,
+   "ESB_Enemies",
+   "Overlaid workspace. Five probes at stride 26 or three TIEs at stride 25. Walker phases reuse it too.",
+   "ram"
+  ],
+  [
+   18973,
+   "ESB_Rocks",
+   "Ten records of 23 bytes in phase 3. Overlaps the end of probe storage.",
+   "ram"
+  ],
+  [
+   19263,
+   "ESB_Roster",
+   "25 records, three character codes then four BCD bytes. Bit 7 of first character marks a Knight.",
+   "ram"
+  ],
+  [
+   19438,
+   "ESB_OfferWave",
+   "Completed wave retained for the advanced start offer.",
+   "ram"
+  ],
+  [
+   19439,
+   "ESB_OfferScore",
+   "Four bytes transferred from the checkpoint.",
+   "ram"
+  ],
+  [
+   19443,
+   "ESB_ClearedWave",
+   "One-based checkpoint at L0 $72B5.",
+   "ram"
+  ],
+  [
+   19444,
+   "ESB_ClearedScore",
+   "BCD checkpoint restored as an advanced start bonus.",
+   "ram"
+  ],
+  [
+   19454,
+   "ESB_CableStock",
+   "Loaded from the AT-ST tally by B0 $956B.",
+   "ram"
+  ],
+  [
+   19461,
+   "ESB_WalkerDepth",
+   "Depth of the current walker candidate.",
+   "ram"
+  ],
+  [
+   19463,
+   "ESB_WalkerTarget",
+   "Object pointer. Body occlusion can clear it.",
+   "ram"
+  ],
+  [
+   19465,
+   "ESB_SignalDepth",
+   "Closest transmission depth.",
+   "ram"
+  ],
+  [
+   19467,
+   "ESB_SignalTarget",
+   "Pointer to the selected signal record.",
+   "ram"
+  ],
+  [
+   19469,
+   "ESB_ProbeDepth",
+   "Closest probe candidate depth.",
+   "ram"
+  ],
+  [
+   19471,
+   "ESB_ProbeTarget",
+   "Destruction routine fetches U here.",
+   "ram"
+  ],
+  [
+   19475,
+   "ESB_ScoutTarget",
+   "AT-ST destruction routine fetches U here.",
+   "ram"
+  ],
+  [
+   19477,
+   "ESB_RockDepth",
+   "Closest rock candidate depth.",
+   "ram"
+  ],
+  [
+   19479,
+   "ESB_RockTarget",
+   "Pointer to a candidate rock.",
+   "ram"
+  ],
+  [
+   19529,
+   "ESB_WaveIndex",
+   "Zero based. Saturates at $FF.",
+   "ram"
+  ],
+  [
+   19530,
+   "ESB_WaveBCD",
+   "Displayed wave after conversion.",
+   "ram"
+  ],
+  [
+   19531,
+   "ESB_TieIndex",
+   "Index used at TIE setup.",
+   "ram"
+  ],
+  [
+   19532,
+   "ESB_ProbeIndex",
+   "Doubled at $6C3C.",
+   "ram"
+  ],
+  [
+   19533,
+   "ESB_WalkerIndex",
+   "Walker phase index.",
+   "ram"
+  ],
+  [
+   19534,
+   "ESB_RockIndex",
+   "Rock capacity and launch pacing.",
+   "ram"
+  ],
+  [
+   19535,
+   "ESB_Phase",
+   "0 probes, 1 walkers, 2 TIEs, 3 rocks.",
+   "ram"
+  ],
+  [
+   19536,
+   "ESB_Protection",
+   "Three-byte JEDI timer. See B1 $95F1 and L0 $ACC4.",
+   "ram"
+  ],
+  [
+   19539,
+   "ESB_Quota",
+   "Remaining kills for this phase.",
+   "ram"
+  ],
+  [
+   19541,
+   "ESB_ProbeGoal",
+   "Probe target copied on entry.",
+   "ram"
+  ],
+  [
+   19542,
+   "ESB_WalkerGoal",
+   "Walker target copied on entry.",
+   "ram"
+  ],
+  [
+   19543,
+   "ESB_TieGoal",
+   "TIE target copied on entry.",
+   "ram"
+  ],
+  [
+   19544,
+   "ESB_RockGoal",
+   "Fourth target copied on entry, also incremented at wave end.",
+   "ram"
+  ],
+  [
+   19545,
+   "ESB_HardStep",
+   "Running increment on the first three wave completions.",
+   "ram"
+  ],
+  [
+   19546,
+   "ESB_HardBase",
+   "Initial value comes from option bits 2 and 3.",
+   "ram"
+  ],
+  [
+   19547,
+   "ESB_Hardness",
+   "Folded phase difficulty. Values beyond 31 fold to 16 through 31.",
+   "ram"
+  ],
+  [
+   19549,
+   "ESB_Transmission",
+   "Transmission difficulty index. B2 $91A8 clamps this byte at eight for the reload table.",
+   "ram"
+  ],
+  [
+   19554,
+   "ESB_OpeningBonus",
+   "First tally flag. Cleared at $726C.",
+   "ram"
+  ],
+  [
+   19555,
+   "ProbeCounter",
+   "Signed count used during probe allocation.",
+   "ram"
+  ],
+  [
+   19559,
+   "ESB_RockCapacity",
+   "Active rock limit. Defeat sets $FF.",
+   "ram"
+  ],
+  [
+   19560,
+   "ESB_RockDelay",
+   "Delay before another launch.",
+   "ram"
+  ],
+  [
+   19566,
+   "ESB_KeyIndex",
+   "Current initials keyboard selection.",
+   "ram"
+  ],
+  [
+   19568,
+   "ESB_RosterScroll",
+   "Roster scroll position.",
+   "ram"
+  ],
+  [
+   19570,
+   "ESB_NewRank",
+   "Placement in the roster.",
+   "ram"
+  ],
+  [
+   19571,
+   "ESB_InitialSlot",
+   "Character index 0 through 3. Separate from the pointer at $4C74.",
+   "ram"
+  ],
+  [
+   19572,
+   "ESB_EntryPtr",
+   "Pointer to the editable entry. $FFFF means no pending input.",
+   "ram"
+  ],
+  [
+   19574,
+   "ESB_PreviousName",
+   "Last accepted three character codes.",
+   "ram"
+  ],
+  [
+   19581,
+   "ESB_JediSets",
+   "Timer routine clamps the table index at three.",
+   "ram"
+  ],
+  [
+   19583,
+   "ESB_JediLetter",
+   "Selected letter.",
+   "ram"
+  ],
+  [
+   19584,
+   "ESB_JediMask",
+   "Four earned letter bits.",
+   "ram"
+  ],
+  [
+   19585,
+   "ESB_JediScale",
+   "Display scale state.",
+   "ram"
+  ],
+  [
+   19586,
+   "ESB_JediDisplay",
+   "Animation stage.",
+   "ram"
+  ],
+  [
+   19588,
+   "ESB_AutoIntercept",
+   "Automatic interception control.",
+   "ram"
+  ],
+  [
+   19589,
+   "ESB_Knight",
+   "Knight status used in advanced restart eligibility.",
+   "ram"
+  ],
+  [
+   19607,
+   "ESB_CableFlags",
+   "Cable launch state flags.",
+   "ram"
+  ],
+  [
+   19617,
+   "ESB_ModulesLeft",
+   "Generator modules still standing.",
+   "ram"
+  ],
+  [
+   19618,
+   "ESB_ModuleFade",
+   "Damage intensity, decays by eight.",
+   "ram"
+  ],
+  [
+   19619,
+   "ESB_ScanPosition",
+   "Signed scanner coordinate from -400 to +400.",
+   "ram"
+  ],
+  [
+   19621,
+   "ESB_HoldAward",
+   "Delay earned by a successful action, initially 30.",
+   "ram"
+  ],
+  [
+   19622,
+   "ESB_ScanHold",
+   "Counts down before the scanner can advance.",
+   "ram"
+  ],
+  [
+   19623,
+   "ESB_ModuleHit",
+   "Damage animation active.",
+   "ram"
+  ],
+  [
+   19624,
+   "ESB_GeneratorText",
+   "Current generator message ID.",
+   "ram"
+  ],
+  [
+   19627,
+   "ESB_StateTicks",
+   "Shared 16-bit counter. Each state controls its reset.",
+   "ram"
+  ],
+  [
+   19641,
+   "ESB_TrainingGuard",
+   "Training mode protection control.",
+   "ram"
+  ],
+  [
+   19658,
+   "ESB_SoundInhibit",
+   "Nonzero blocks only calls via the gated sound path.",
+   "ram"
+  ],
+  [
+   19659,
+   "ESB_ScoutKills",
+   "AT-ST count. Capped at 50, then at 25 for cable allocation.",
+   "ram"
+  ],
+  [
+   19664,
+   "ESB_CreditCue",
+   "First credit speech latch.",
+   "ram"
+  ],
+  [
+   19668,
+   "OfferExtended",
+   "Once-only extension flag.",
+   "ram"
+  ],
+  [
+   19669,
+   "ESB_BodyCount",
+   "Twentieth qualifying body check plays $03. $80 locks out repeats.",
+   "ram"
+  ],
+  [
+   19672,
+   "ESB_HitLatchA",
+   "Projectile warning history.",
+   "ram"
+  ],
+  [
+   19673,
+   "ESB_HitLatchB",
+   "Space hit warning history. Cleared on rock entry.",
+   "ram"
+  ],
+  [
+   19674,
+   "PassBySlot",
+   "Current speaker guard for fighter fly-by.",
+   "ram"
+  ],
+  [
+   19675,
+   "PassByRange",
+   "Closest fighter distance.",
+   "ram"
+  ],
+  [
+   19677,
+   "ESB_JediWarning",
+   "Low timer warning latch. Command $50 sounds once.",
+   "ram"
+  ],
+  [
+   19678,
+   "ESB_FirstProbe",
+   "First probe kill speech guard.",
+   "ram"
+  ],
+  [
+   19716,
+   "ESB_SavedTopTen",
+   "70-byte persistent score shadow.",
+   "ram"
+  ],
+  [
+   19835,
+   "ESB_Options",
+   "Bits 1..0 shields minus two, 3..2 base, 4 suppress timer, 5 sequential letters.",
+   "ram"
+  ],
+  [
+   20480,
+   "MATH_RAM",
+   "Original hardware symbol.",
+   "ram"
+  ],
+  [
+   24581,
+   "L0_IRQ",
+   "Pointed to by $FFF8 on page zero.",
+   "code"
+  ],
+  [
+   24587,
+   "L0_CallOtherPage",
+   "Switch $4684, consume stacked PC as an indirect call, then switch back.",
+   "code"
+  ],
+  [
+   24738,
+   "Gate_60A2_ESB_ResetModels",
+   "Transfer to L1:$D84E ESB_ResetModels.",
+   "gate"
+  ],
+  [
+   24744,
+   "Gate_60A8_ESB_LoadModel",
+   "Transfer to L1:$D868 ESB_LoadModel.",
+   "gate"
+  ],
+  [
+   24750,
+   "Gate_60AE_ESB_CopyModel",
+   "Transfer to L1:$D86A ESB_CopyModel.",
+   "gate"
+  ],
+  [
+   24756,
+   "Gate_60B4_L1_D8BC",
+   "Transfer to L1:$D8BC L1_ProjectObject.",
+   "gate"
+  ],
+  [
+   24762,
+   "Gate_60BA_L1_D8AC",
+   "Transfer to L1:$D8AC L1_Entry_D8AC.",
+   "gate"
+  ],
+  [
+   24768,
+   "Gate_60C0_L1_D8DD",
+   "Transfer to L1:$D8DD L1_ProjectVisible.",
+   "gate"
+  ],
+  [
+   24774,
+   "Gate_60C6_L1_D905",
+   "Transfer to L1:$D905 L1_ProjectNext.",
+   "gate"
+  ],
+  [
+   24780,
+   "Gate_60CC_L1_D9EF",
+   "Transfer to L1:$D9EF L1_Entry_D9EF.",
+   "gate"
+  ],
+  [
+   24786,
+   "Gate_60D2_L1_D92D",
+   "Transfer to L1:$D92D L1_Entry_D92D.",
+   "gate"
+  ],
+  [
+   24792,
+   "Gate_60D8_L1_D92F",
+   "Transfer to L1:$D92F L1_Entry_D92F.",
+   "gate"
+  ],
+  [
+   24798,
+   "Gate_60DE_L1_D9F6",
+   "Transfer to L1:$D9F6 L1_Entry_D9F6.",
+   "gate"
+  ],
+  [
+   24804,
+   "Gate_60E4_L1_DA2C",
+   "Transfer to L1:$DA2C L1_Entry_DA2C.",
+   "gate"
+  ],
+  [
+   24810,
+   "Gate_60EA_L1_DA2A",
+   "Transfer to L1:$DA2A L1_Entry_DA2A.",
+   "gate"
+  ],
+  [
+   24816,
+   "Gate_60F0_L1_66D0",
+   "Transfer to L1:$66D0 L1_Entry_66D0.",
+   "gate"
+  ],
+  [
+   24822,
+   "Gate_60F6_L1_DrawRoster",
+   "Transfer to L1:$DEE2 L1_DrawRoster.",
+   "gate"
+  ],
+  [
+   24828,
+   "Gate_60FC_L1_E209",
+   "Transfer to L1:$E209 L1_Entry_E209.",
+   "gate"
+  ],
+  [
+   24834,
+   "Gate_6102_L1_InsertScore",
+   "Transfer to L1:$E22D L1_InsertScore.",
+   "gate"
+  ],
+  [
+   24840,
+   "Gate_6108_L1_ReadInitials",
+   "Transfer to L1:$E29B L1_ReadInitials.",
+   "gate"
+  ],
+  [
+   24846,
+   "Gate_610E_L1_E3E8",
+   "Transfer to L1:$E3E8 L1_RosterHelper.",
+   "gate"
+  ],
+  [
+   24852,
+   "Gate_6114_L1_ValidateRoster",
+   "Transfer to L1:$E400 L1_ValidateRoster.",
+   "gate"
+  ],
+  [
+   24858,
+   "Gate_611A_L1_SeedTopTen",
+   "Transfer to L1:$E47D L1_SeedTopTen.",
+   "gate"
+  ],
+  [
+   24864,
+   "Gate_6120_L1_712B",
+   "Transfer to L1:$712B L1_Entry_712B.",
+   "gate"
+  ],
+  [
+   24870,
+   "Gate_6126_L1_7389",
+   "Transfer to L1:$7389 L1_Entry_7389.",
+   "gate"
+  ],
+  [
+   24876,
+   "Gate_612C_L1_73D9",
+   "Transfer to L1:$73D9 L1_Entry_73D9.",
+   "gate"
+  ],
+  [
+   24882,
+   "Gate_6132_L1_74A7",
+   "Transfer to L1:$74A7 L1_Entry_74A7.",
+   "gate"
+  ],
+  [
+   24888,
+   "Gate_6138_L1_7521",
+   "Transfer to L1:$7521 L1_Entry_7521.",
+   "gate"
+  ],
+  [
+   24894,
+   "Gate_613E_L1_754F",
+   "Transfer to L1:$754F L1_Entry_754F.",
+   "gate"
+  ],
+  [
+   24900,
+   "Gate_6144_L1_7576",
+   "Transfer to L1:$7576 L1_Entry_7576.",
+   "gate"
+  ],
+  [
+   24906,
+   "Gate_614A_L1_768E",
+   "Transfer to L1:$768E L1_Entry_768E.",
+   "gate"
+  ],
+  [
+   24912,
+   "Gate_6150_L1_76A2",
+   "Transfer to L1:$76A2 L1_Entry_76A2.",
+   "gate"
+  ],
+  [
+   24918,
+   "Gate_6156_L1_76AD",
+   "Transfer to L1:$76AD L1_Entry_76AD.",
+   "gate"
+  ],
+  [
+   24924,
+   "Gate_615C_L1_773E",
+   "Transfer to L1:$773E L1_Entry_773E.",
+   "gate"
+  ],
+  [
+   24930,
+   "Gate_6162_L1_788B",
+   "Transfer to L1:$788B L1_Entry_788B.",
+   "gate"
+  ],
+  [
+   24936,
+   "Gate_6168_L1_79AC",
+   "Transfer to L1:$79AC L1_Entry_79AC.",
+   "gate"
+  ],
+  [
+   24942,
+   "Gate_616E_L1_7AA6",
+   "Transfer to L1:$7AA6 L1_Entry_7AA6.",
+   "gate"
+  ],
+  [
+   24948,
+   "Gate_6174_L1_7AC9",
+   "Transfer to L1:$7AC9 L1_Entry_7AC9.",
+   "gate"
+  ],
+  [
+   24954,
+   "Gate_617A_L1_7AE7",
+   "Transfer to L1:$7AE7 L1_Entry_7AE7.",
+   "gate"
+  ],
+  [
+   24960,
+   "Gate_6180_L1_7C0F",
+   "Transfer to L1:$7C0F L1_Entry_7C0F.",
+   "gate"
+  ],
+  [
+   24966,
+   "Gate_6186_ESB_ClearDebris",
+   "Transfer to L1:$E53D ESB_ClearDebris.",
+   "gate"
+  ],
+  [
+   24972,
+   "Gate_618C_L1_E57C",
+   "Transfer to L1:$E57C L1_Entry_E57C.",
+   "gate"
+  ],
+  [
+   24978,
+   "Gate_6192_L1_E587",
+   "Transfer to L1:$E587 L1_Entry_E587.",
+   "gate"
+  ],
+  [
+   24984,
+   "Gate_6198_L1_E58E",
+   "Transfer to L1:$E58E L1_Entry_E58E.",
+   "gate"
+  ],
+  [
+   24990,
+   "Gate_619E_L1_E59C",
+   "Transfer to L1:$E59C L1_Entry_E59C.",
+   "gate"
+  ],
+  [
+   24996,
+   "Gate_61A4_L1_E595",
+   "Transfer to L1:$E595 L1_Entry_E595.",
+   "gate"
+  ],
+  [
+   25002,
+   "Gate_61AA_L1_StepDebris",
+   "Transfer to L1:$E846 L1_StepDebris.",
+   "gate"
+  ],
+  [
+   25008,
+   "Gate_61B0_L1_E8E4",
+   "Transfer to L1:$E8E4 L1_Entry_E8E4.",
+   "gate"
+  ],
+  [
+   25014,
+   "L0_MainLoop",
+   "Main loop re-entry after the selected handler returns.",
+   "code"
+  ],
+  [
+   25126,
+   "L0_Dispatch",
+   "Advance the clock and process credits before fetching the state.",
+   "code"
+  ],
+  [
+   25133,
+   "L0_InvalidState",
+   "BCC to self if the unsigned state is at least 77.",
+   "code"
+  ],
+  [
+   25140,
+   "L0_InvokeState",
+   "X = $6239 + 2 * state. Call through the big-endian pointer.",
+   "code"
+  ],
+  [
+   25145,
+   "Data_States",
+   "77 big-endian pointers. $627F through $628B are part of this table. MWAIT is on L1.",
+   "table"
+  ],
+  [
+   25299,
+   "L0_ClockAndCredit",
+   "Increment the 16-bit clock before the credit logic.",
+   "code"
+  ],
+  [
+   25311,
+   "L0_CreditCheck",
+   "First credit cue is command $0A.",
+   "code"
+  ],
+  [
+   25440,
+   "State_Boot",
+   "State $00. ",
+   "code"
+  ],
+  [
+   25573,
+   "State_AttractInit",
+   "State $01. ",
+   "code"
+  ],
+  [
+   25659,
+   "Data_AttractSounds",
+   "Five sound stub pointers.",
+   "table"
+  ],
+  [
+   25669,
+   "State_AttractFrame",
+   "State $02. ",
+   "code"
+  ],
+  [
+   25729,
+   "State_AttractPage5Init",
+   "State $05. ",
+   "code"
+  ],
+  [
+   25763,
+   "State_AttractPage5",
+   "State $06. ",
+   "code"
+  ],
+  [
+   25912,
+   "State_AttractPage3Init",
+   "State $03. ",
+   "code"
+  ],
+  [
+   25945,
+   "State_AttractPage3",
+   "State $04. ",
+   "code"
+  ],
+  [
+   26225,
+   "State_AttractPage7Init",
+   "State $07. ",
+   "code"
+  ],
+  [
+   26253,
+   "State_AttractPage7",
+   "State $08. ",
+   "code"
+  ],
+  [
+   26345,
+   "State_AttractPage9Init",
+   "State $09. ",
+   "code"
+  ],
+  [
+   26387,
+   "State_AttractPage9",
+   "State $0A. ",
+   "code"
+  ],
+  [
+   26491,
+   "State_SelectCue",
+   "State $0B. ",
+   "code"
+  ],
+  [
+   26502,
+   "State_NewGame",
+   "State $0C. ",
+   "code"
+  ],
+  [
+   26511,
+   "L0_ResetSession",
+   "Shared reset path. Advanced start enters here, bypassing the preceding clear.",
+   "code"
+  ],
+  [
+   26586,
+   "State_FlightInit",
+   "State $13. ",
+   "code"
+  ],
+  [
+   26645,
+   "State_ToWave",
+   "State $14. ",
+   "code"
+  ],
+  [
+   26650,
+   "State_SelectInit",
+   "State $0D. ",
+   "code"
+  ],
+  [
+   26690,
+   "Data_SelectCentres",
+   "Signed Y,X pairs for five targets. Hit requires absolute X below 52, Y below 72 and sum below 80.",
+   "table"
+  ],
+  [
+   26710,
+   "State_SelectFrame",
+   "State $0E. Timeout at 256 selects index zero. Five target centres precede the code.",
+   "code"
+  ],
+  [
+   27008,
+   "State_LaunchInit",
+   "State $0F. ",
+   "code"
+  ],
+  [
+   27033,
+   "State_LaunchWait",
+   "State $10. ",
+   "code"
+  ],
+  [
+   27056,
+   "State_AdvanceInit",
+   "State $11. ",
+   "code"
+  ],
+  [
+   27125,
+   "Data_OfferCentre",
+   "Advanced restart target, Y then X.",
+   "table"
+  ],
+  [
+   27129,
+   "State_AdvanceFrame",
+   "State $12. Advanced restart. Expiry at $0200 returns to attract.",
+   "code"
+  ],
+  [
+   27463,
+   "L0_ExtendOffer",
+   "Extend the waiting period once when another credit is needed.",
+   "code"
+  ],
+  [
+   27477,
+   "State_WaveSetup",
+   "State $15. Increment the byte before limiting the display to 99. Index $FF therefore displays zero.",
+   "code"
+  ],
+  [
+   27530,
+   "State_ToProbes",
+   "State $16. ",
+   "code"
+  ],
+  [
+   27535,
+   "State_ProbeSetup",
+   "State $17. ",
+   "code"
+  ],
+  [
+   27576,
+   "State_ProbeWorld",
+   "State $45. ",
+   "code"
+  ],
+  [
+   27659,
+   "State_ProbeIntro",
+   "State $18. ",
+   "code"
+  ],
+  [
+   27708,
+   "State_ProbeDifficulty",
+   "State $19. Double the probe index, add base, fold at 32. See also $6CA4.",
+   "code"
+  ],
+  [
+   27743,
+   "State_ProbePlay",
+   "State $1A. ",
+   "code"
+  ],
+  [
+   27812,
+   "L0_ProbeEscalate",
+   "After quota or tick 100, advance the cannon index every 32 and signal index every 16 ticks.",
+   "code"
+  ],
+  [
+   27883,
+   "Data_SignalSounds",
+   "Four full-transmission cue addresses.",
+   "table"
+  ],
+  [
+   27891,
+   "State_SignalFull",
+   "State $1B. Wave one uses a fixed cue. Later waves select through $6CEB.",
+   "code"
+  ],
+  [
+   27947,
+   "State_SignalPlay",
+   "State $1C. ",
+   "code"
+  ],
+  [
+   28010,
+   "State_ProbeExitInit",
+   "State $1D. ",
+   "code"
+  ],
+  [
+   28019,
+   "State_ProbeExit",
+   "State $1E. ",
+   "code"
+  ],
+  [
+   28095,
+   "State_WalkerSetup",
+   "State $1F. Phase 1 copies the walker quota. Follow state $46 to the generator.",
+   "code"
+  ],
+  [
+   28133,
+   "State_WalkerWorld",
+   "State $46. ",
+   "code"
+  ],
+  [
+   28228,
+   "State_WalkerPlay",
+   "State $20. ",
+   "code"
+  ],
+  [
+   28336,
+   "State_WalkerEndInit",
+   "State $21. ",
+   "code"
+  ],
+  [
+   28355,
+   "State_WalkerEnd",
+   "State $22. ",
+   "code"
+  ],
+  [
+   28424,
+   "State_EvacuateInit",
+   "State $23. ",
+   "code"
+  ],
+  [
+   28438,
+   "State_Evacuate",
+   "State $24. ",
+   "code"
+  ],
+  [
+   28502,
+   "State_TieSetup",
+   "State $25. Phase 2 starts the Falcon encounter.",
+   "code"
+  ],
+  [
+   28538,
+   "State_TieWorld",
+   "State $47. ",
+   "code"
+  ],
+  [
+   28612,
+   "State_TieIntro",
+   "State $26. ",
+   "code"
+  ],
+  [
+   28707,
+   "State_TieBegin",
+   "State $27. ",
+   "code"
+  ],
+  [
+   28709,
+   "State_TiePlay",
+   "State $28. ",
+   "code"
+  ],
+  [
+   28785,
+   "State_TieExitInit",
+   "State $29. ",
+   "code"
+  ],
+  [
+   28794,
+   "State_TieExit",
+   "State $2A. ",
+   "code"
+  ],
+  [
+   28861,
+   "State_RockSetup",
+   "State $2B. Phase 3 retains the previous cannon records. Rock setup only resets rock slots.",
+   "code"
+  ],
+  [
+   28899,
+   "State_RockWorld",
+   "State $48. ",
+   "code"
+  ],
+  [
+   28941,
+   "L0_ResetSpaceWarning",
+   "Clear $4CD9 on entry to the asteroid field.",
+   "code"
+  ],
+  [
+   28990,
+   "State_RockPlay",
+   "State $2C. Still calls the shared shot updater at $7147. New launches cease before the exit.",
+   "code"
+  ],
+  [
+   28999,
+   "L0_RockShotUpdate",
+   "Shared projectile step through B1 $9185.",
+   "code"
+  ],
+  [
+   29103,
+   "L0_StopLaunchCue",
+   "Sound $20 at the end of launches.",
+   "code"
+  ],
+  [
+   29131,
+   "State_RockExitInit",
+   "State $2D. Award a letter through $81E4. No independent 5,000 point award here.",
+   "code"
+  ],
+  [
+   29145,
+   "State_RockExit",
+   "State $2E. ",
+   "code"
+  ],
+  [
+   29225,
+   "State_ToTally",
+   "State $2F. States $2F and $30 share this entry and fall through to $31.",
+   "code"
+  ],
+  [
+   29229,
+   "State_TallyInit",
+   "State $31. Awards 2,500, then increments the state.",
+   "code"
+  ],
+  [
+   29246,
+   "L0_TallyPoints",
+   "Award 2,500.",
+   "code"
+  ],
+  [
+   29251,
+   "State_TallyFrame",
+   "State $32. At count 64 apply any opening bonus. Count 128 clears the flag.",
+   "code"
+  ],
+  [
+   29280,
+   "L0_OpeningPoints",
+   "Apply the initial selection bonus.",
+   "code"
+  ],
+  [
+   29300,
+   "State_WaveComplete",
+   "State $33. Increment all four targets up to 90. Save wave and BCD score, then fall through into $34.",
+   "code"
+  ],
+  [
+   29309,
+   "L0_BumpTargets",
+   "Each unsigned target increases by one, capped at 90.",
+   "code"
+  ],
+  [
+   29361,
+   "L0_SaveCheckpoint",
+   "Save the completed wave and four BCD score bytes.",
+   "code"
+  ],
+  [
+   29380,
+   "State_NextWave",
+   "State $34. Use the outgoing index. For 0..2 increment the step and add it to base. Return to $15.",
+   "code"
+  ],
+  [
+   29399,
+   "L0_AdvanceIndex",
+   "INC followed by DEC on wrap keeps the internal index at $FF.",
+   "code"
+  ],
+  [
+   29412,
+   "State_ProbeDefeatInit",
+   "State $35. ",
+   "code"
+  ],
+  [
+   29430,
+   "State_ProbeDefeat",
+   "State $36. ",
+   "code"
+  ],
+  [
+   29471,
+   "State_WalkerDefeatInit",
+   "State $37. ",
+   "code"
+  ],
+  [
+   29489,
+   "State_WalkerDefeat",
+   "State $38. ",
+   "code"
+  ],
+  [
+   29530,
+   "State_TieDefeatInit",
+   "State $39. ",
+   "code"
+  ],
+  [
+   29548,
+   "State_TieDefeat",
+   "State $3A. ",
+   "code"
+  ],
+  [
+   29610,
+   "State_RockDefeatInit",
+   "State $3B. ",
+   "code"
+  ],
+  [
+   29633,
+   "State_RockDefeat",
+   "State $3C. ",
+   "code"
+  ],
+  [
+   29692,
+   "State_OtherDefeatInit",
+   "State $3D. ",
+   "code"
+  ],
+  [
+   29710,
+   "State_OtherDefeat",
+   "State $3E. ",
+   "code"
+  ],
+  [
+   29748,
+   "State_EndPlay",
+   "State $3F. ",
+   "code"
+  ],
+  [
+   29753,
+   "State_Qualify",
+   "State $40. Validate, then insert via L1. Branch to $41 if an entry exists. Otherwise test restart eligibility.",
+   "code"
+  ],
+  [
+   29783,
+   "L0_CheckBoard",
+   "Call L1 $E400 before testing qualification at L1 $E22D.",
+   "code"
+  ],
+  [
+   29800,
+   "L0_CheckKnight",
+   "On Knight status transfer the saved wave and score to the offer.",
+   "code"
+  ],
+  [
+   29823,
+   "L0_OfferGate",
+   "Require a saved wave of at least three.",
+   "code"
+  ],
+  [
+   29834,
+   "L0_ResultAudio",
+   "Skip $1E in space. Command $30 follows.",
+   "code"
+  ],
+  [
+   29852,
+   "State_NameInit",
+   "State $41. Prepare the roster screen and start sound $31.",
+   "code"
+  ],
+  [
+   29884,
+   "State_NameEntry",
+   "State $42. Draw via $60F6, accept input via $6108. Timeout at 640 cancels the pending pointer.",
+   "code"
+  ],
+  [
+   29927,
+   "L0_EntryTimeout",
+   "At 640 store $FFFF into the entry pointer.",
+   "code"
+  ],
+  [
+   29983,
+   "State_TrainingInit",
+   "State $43. ",
+   "code"
+  ],
+  [
+   30018,
+   "State_Training",
+   "State $44. On completion or 400 ticks, dispatch by phase through $757B. Clear damage and training guard.",
+   "code"
+  ],
+  [
+   30075,
+   "Data_TrainingStates",
+   "Resume states for phases zero through three.",
+   "table"
+  ],
+  [
+   30124,
+   "ESB_InitTargets",
+   "Set the starting objectives.",
+   "code"
+  ],
+  [
+   30162,
+   "State_ServiceInit",
+   "State $49. ",
+   "code"
+  ],
+  [
+   30177,
+   "State_ServiceFrame",
+   "State $4A. ",
+   "code"
+  ],
+  [
+   30211,
+   "State_OptionInit",
+   "State $4B. ",
+   "code"
+  ],
+  [
+   30233,
+   "State_OptionFrame",
+   "State $4C. ",
+   "code"
+  ],
+  [
+   30618,
+   "sw__PGM26",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   30724,
+   "L0_NextFighter",
+   "Advance the TIE slot cursor.",
+   "code"
+  ],
+  [
+   33027,
+   "Gate_8103_B0_85EC",
+   "Transfer to B0:$85EC B0_Entry_85EC.",
+   "gate"
+  ],
+  [
+   33045,
+   "Gate_8115_B3_8A6A",
+   "Transfer to B3:$8A6A B3_Entry_8A6A.",
+   "gate"
+  ],
+  [
+   33069,
+   "Gate_812D_ESB_InitEnemyShots",
+   "Transfer to B1:$8EFC ESB_InitEnemyShots.",
+   "gate"
+  ],
+  [
+   33093,
+   "Gate_8145_B3_8613",
+   "Transfer to B3:$8613 B3_Entry_8613.",
+   "gate"
+  ],
+  [
+   33111,
+   "Gate_8157_B1_AutoIntercept",
+   "Transfer to B1:$9645 B1_AutoIntercept.",
+   "gate"
+  ],
+  [
+   33132,
+   "Gate_816C_B1_DrawJedi",
+   "Transfer to B1:$9663 B1_DrawJedi.",
+   "gate"
+  ],
+  [
+   33156,
+   "Gate_8184_B3_LaserPass",
+   "Transfer to B3:$97CB B3_LaserPass.",
+   "gate"
+  ],
+  [
+   33174,
+   "Gate_8196_B2_8FB7",
+   "Transfer to B2:$8FB7 B2_Entry_8FB7.",
+   "gate"
+  ],
+  [
+   33195,
+   "Gate_81AB_B3_98D3",
+   "Transfer to B3:$98D3 B3_Entry_98D3.",
+   "gate"
+  ],
+  [
+   33216,
+   "Gate_81C0_B1_WalkerFireB",
+   "Transfer to B1:$8FF7 B1_WalkerFireB.",
+   "gate"
+  ],
+  [
+   33234,
+   "Gate_81D2_B1_ProjectShots",
+   "Transfer to B1:$922B B1_ProjectShots.",
+   "gate"
+  ],
+  [
+   33252,
+   "Gate_81E4_B1_AwardLetter",
+   "Transfer to B1:$9573 B1_AwardLetter.",
+   "gate"
+  ],
+  [
+   33273,
+   "Gate_81F9_B3_FlyTies",
+   "Transfer to B3:$8674 B3_FlyTies.",
+   "gate"
+  ],
+  [
+   33297,
+   "Gate_8211_B0_9915",
+   "Transfer to B0:$9915 B0_Entry_9915.",
+   "gate"
+  ],
+  [
+   33312,
+   "Gate_8220_B3_TieRecord",
+   "Candidate B3:$89AC after the B3 read at $9540. Requires a Slapstic bus trace.",
+   "gate"
+  ],
+  [
+   33327,
+   "Gate_822F_B1_866F",
+   "Transfer to B1:$866F B1_Entry_866F.",
+   "gate"
+  ],
+  [
+   33351,
+   "Gate_8247_B0_InitCables",
+   "Transfer to B0:$9561 B0_InitCables.",
+   "gate"
+  ],
+  [
+   33372,
+   "Gate_825C_B2_86C7",
+   "Transfer to B2:$86C7 B2_Entry_86C7.",
+   "gate"
+  ],
+  [
+   33396,
+   "Gate_8274_B1_99F8",
+   "Transfer to B1:$99F8 B1_Entry_99F8.",
+   "gate"
+  ],
+  [
+   33414,
+   "Gate_8286_B1_99C3",
+   "Transfer to B1:$99C3 B1_Entry_99C3.",
+   "gate"
+  ],
+  [
+   33429,
+   "Gate_8295_B1_ProbeFire",
+   "Transfer to B1:$9063 B1_ProbeFire.",
+   "gate"
+  ],
+  [
+   33447,
+   "Gate_82A7_B3_85EC",
+   "Transfer to B3:$85EC B3_Entry_85EC.",
+   "gate"
+  ],
+  [
+   33465,
+   "Gate_82B9_B0_StepCable",
+   "Transfer to B0:$9590 B0_StepCable.",
+   "gate"
+  ],
+  [
+   33483,
+   "Gate_82CB_B1_9A0E",
+   "Transfer to B1:$9A0E B1_Entry_9A0E.",
+   "gate"
+  ],
+  [
+   33507,
+   "Gate_82E3_B3_TieRetire",
+   "Transfer to B3:$8A93 B3_TieRetire.",
+   "gate"
+  ],
+  [
+   33528,
+   "Gate_82F8_ESB_SignalImpact",
+   "Candidate B3:$9CF2 after the B3 read at $9548. Requires a Slapstic bus trace.",
+   "gate"
+  ],
+  [
+   33543,
+   "Gate_8307_B3_FireLaser",
+   "Transfer to B3:$9561 B3_FireLaser.",
+   "gate"
+  ],
+  [
+   33561,
+   "Gate_8319_B3_TiePatrol",
+   "Transfer to B3:$8E27 B3_TiePatrol.",
+   "gate"
+  ],
+  [
+   33582,
+   "Gate_832E_B0_891A",
+   "Transfer to B0:$891A B0_Entry_891A.",
+   "gate"
+  ],
+  [
+   33606,
+   "Gate_8346_B2_9C16",
+   "Transfer to B2:$9C16 B2_Entry_9C16.",
+   "gate"
+  ],
+  [
+   33624,
+   "Gate_8358_B3_Reinforcements",
+   "Transfer to B3:$8D85 B3_Reinforcements.",
+   "gate"
+  ],
+  [
+   33642,
+   "Gate_836A_B3_8A6A",
+   "Transfer to B3:$8A6A B3_Entry_8A6A.",
+   "gate"
+  ],
+  [
+   33663,
+   "Gate_837F_B2_AllocateProbe",
+   "Transfer to B2:$877C B2_AllocateProbe.",
+   "gate"
+  ],
+  [
+   33681,
+   "Gate_8391_B0_8674",
+   "Transfer to B0:$8674 B0_Entry_8674.",
+   "gate"
+  ],
+  [
+   33699,
+   "Gate_83A3_B3_98E8",
+   "Transfer to B3:$98E8 B3_Entry_98E8.",
+   "gate"
+  ],
+  [
+   33720,
+   "Gate_83B8_B1_InitGenerator",
+   "Transfer to B1:$99D7 B1_InitGenerator.",
+   "gate"
+  ],
+  [
+   33738,
+   "Gate_83CA_B3_98D3",
+   "Transfer to B3:$98D3 B3_Entry_98D3.",
+   "gate"
+  ],
+  [
+   33759,
+   "Gate_83DF_B0_9614",
+   "Transfer to B0:$9614 B0_Entry_9614.",
+   "gate"
+  ],
+  [
+   33777,
+   "Gate_83F1_B3_LaserStage",
+   "Transfer to B3:$9838 B3_LaserStage.",
+   "gate"
+  ],
+  [
+   33795,
+   "Gate_8403_B1_TickProtection",
+   "Transfer to B1:$95F1 B1_TickProtection.",
+   "gate"
+  ],
+  [
+   33819,
+   "Gate_841B_B2_965E",
+   "Transfer to B2:$965E B2_Entry_965E.",
+   "gate"
+  ],
+  [
+   33837,
+   "Gate_842D_B1_9561",
+   "Transfer to B1:$9561 B1_Entry_9561.",
+   "gate"
+  ],
+  [
+   33855,
+   "Gate_843F_B3_9989",
+   "Transfer to B3:$9989 B3_Entry_9989.",
+   "gate"
+  ],
+  [
+   33876,
+   "Gate_8454_B2_DestroyProbe",
+   "Transfer to B2:$92EE B2_DestroyProbe.",
+   "gate"
+  ],
+  [
+   33894,
+   "Gate_8466_B3_9B6D",
+   "Transfer to B3:$9B6D B3_Entry_9B6D.",
+   "gate"
+  ],
+  [
+   33918,
+   "Gate_847E_B0_8705",
+   "Transfer to B0:$8705 B0_Entry_8705.",
+   "gate"
+  ],
+  [
+   33942,
+   "Gate_8496_B3_FlyTies",
+   "Transfer to B3:$8674 B3_FlyTies.",
+   "gate"
+  ],
+  [
+   33960,
+   "Gate_84A8_B2_RockLoop",
+   "Transfer to B2:$96E0 B2_RockLoop.",
+   "gate"
+  ],
+  [
+   33978,
+   "Gate_84BA_B3_LaserEffect",
+   "Transfer to B3:$988C B3_LaserEffect.",
+   "gate"
+  ],
+  [
+   33996,
+   "Gate_84CC_B1_StepShots",
+   "Transfer to B1:$9185 B1_StepShots.",
+   "gate"
+  ],
+  [
+   34014,
+   "Gate_84DE_B2_InitRocks",
+   "Transfer to B2:$9561 B2_InitRocks.",
+   "gate"
+  ],
+  [
+   34032,
+   "Gate_84F0_B1_WalkerFireA",
+   "Transfer to B1:$8F8B B1_WalkerFireA.",
+   "gate"
+  ],
+  [
+   34047,
+   "Gate_84FF_B0_969D",
+   "Transfer to B0:$969D B0_Entry_969D.",
+   "gate"
+  ],
+  [
+   34068,
+   "Gate_8514_B1_86E1",
+   "Transfer to B1:$86E1 B1_Entry_86E1.",
+   "gate"
+  ],
+  [
+   34086,
+   "Gate_8526_B2_RockRoutine",
+   "Transfer to B2:$9983 B2_RockRoutine.",
+   "gate"
+  ],
+  [
+   34104,
+   "Gate_8538_B0_9003",
+   "Transfer to B0:$9003 B0_Entry_9003.",
+   "gate"
+  ],
+  [
+   34128,
+   "Gate_8550_B1_88FD",
+   "Transfer to B1:$88FD B1_Entry_88FD.",
+   "gate"
+  ],
+  [
+   34149,
+   "Gate_8565_B3_DrawLaser",
+   "Transfer to B3:$95D3 B3_DrawLaser.",
+   "gate"
+  ],
+  [
+   34170,
+   "Gate_857A_B1_TieFire",
+   "Transfer to B1:$8F16 B1_TieFire.",
+   "gate"
+  ],
+  [
+   34188,
+   "Gate_858C_B1_DestroyScout",
+   "Transfer to B1:$8E33 B1_DestroyScout.",
+   "gate"
+  ],
+  [
+   34206,
+   "Gate_859E_B2_85EC",
+   "Transfer to B2:$85EC B2_Entry_85EC.",
+   "gate"
+  ],
+  [
+   34227,
+   "Gate_85B3_B0_93B4",
+   "Transfer to B0:$93B4 B0_Entry_93B4.",
+   "gate"
+  ],
+  [
+   34248,
+   "Gate_85C8_B1_InterceptShot",
+   "Transfer to B1:$9502 B1_InterceptShot.",
+   "gate"
+  ],
+  [
+   34266,
+   "Gate_85DA_B1_85EC",
+   "Transfer to B1:$85EC B1_Entry_85EC.",
+   "gate"
+  ],
+  [
+   34284,
+   "B0_Entry_85EC",
+   "Destination of the gate at B0:$8103.",
+   "destination"
+  ],
+  [
+   34420,
+   "B0_Entry_8674",
+   "Destination of the gate at B0:$8391.",
+   "destination"
+  ],
+  [
+   34565,
+   "B0_Entry_8705",
+   "Destination of the gate at B0:$847E.",
+   "destination"
+  ],
+  [
+   34672,
+   "B0_WalkerBounds",
+   "Compare world coordinates before motion.",
+   "code"
+  ],
+  [
+   34856,
+   "B0_HeadMotion",
+   "AT-AT head yaw and pitch rates.",
+   "code"
+  ],
+  [
+   35032,
+   "ATAT_MotionTable",
+   "Idle, travel, collapse. Index is twice the movement state.",
+   "table"
+  ],
+  [
+   35056,
+   "Handler_B0_88F0",
+   "Handler via B0:$88D8.",
+   "code"
+  ],
+  [
+   35057,
+   "B0_WalkerTravel",
+   "Advance the world X coordinate by 51.",
+   "code"
+  ],
+  [
+   35065,
+   "B0_CableCollapse",
+   "Subtract $0400 from height, then dispatch breakup on signed underflow.",
+   "code"
+  ],
+  [
+   35098,
+   "B0_Entry_891A",
+   "Destination of the gate at B0:$832E.",
+   "destination"
+  ],
+  [
+   35300,
+   "B0_WalkerBody",
+   "Body pose and transforms.",
+   "code"
+  ],
+  [
+   35714,
+   "B0_HeadBasis",
+   "Build the orientation and head anchor in fixed point.",
+   "code"
+  ],
+  [
+   35789,
+   "ATAT_Slots",
+   "Three walker slots, each with 4 leg selectors.",
+   "table"
+  ],
+  [
+   35795,
+   "ATAT_Slot0",
+   "One descriptor per leg.",
+   "table"
+  ],
+  [
+   35803,
+   "ATAT_Slot1",
+   "One descriptor per leg.",
+   "table"
+  ],
+  [
+   35811,
+   "ATAT_Slot2",
+   "One descriptor per leg.",
+   "table"
+  ],
+  [
+   35819,
+   "ATAT_Leg_8BEB",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35824,
+   "ATAT_Leg_8BF0",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35829,
+   "ATAT_Leg_8BF5",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35834,
+   "ATAT_Leg_8BFA",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35839,
+   "ATAT_Leg_8BFF",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35844,
+   "ATAT_Leg_8C04",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35849,
+   "ATAT_Leg_8C09",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35854,
+   "ATAT_Leg_8C0E",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35859,
+   "ATAT_Leg_8C13",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35864,
+   "ATAT_Leg_8C18",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35869,
+   "ATAT_Leg_8C1D",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35874,
+   "ATAT_Leg_8C22",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   35932,
+   "B0_LegPose",
+   "Use joint tables and per-leg phase offsets.",
+   "code"
+  ],
+  [
+   36226,
+   "B0_WalkerKnee",
+   "Negate and shift walker height for knee geometry.",
+   "code"
+  ],
+  [
+   36514,
+   "B0_AimMetric",
+   "Projected distance test.",
+   "code"
+  ],
+  [
+   36577,
+   "B0_BodyTest",
+   "Reject by depth before testing the body. Body occlusion can prevent a more distant hit.",
+   "code"
+  ],
+  [
+   36689,
+   "B0_CountBodyAim",
+   "Count qualifying checks, including retained aim. $8F5B sends $03 on check 20.",
+   "code"
+  ],
+  [
+   36708,
+   "B0_HeadTest",
+   "Test the smaller head region.",
+   "code"
+  ],
+  [
+   36774,
+   "B0_EyeTest",
+   "Eye aperture uses four projected vertices.",
+   "code"
+  ],
+  [
+   36867,
+   "B0_Entry_9003",
+   "Destination of the gate at B0:$8538.",
+   "destination"
+  ],
+  [
+   36870,
+   "B0_BreakWalker",
+   "Direct shot and completed collapse converge here.",
+   "code"
+  ],
+  [
+   36942,
+   "B0_KneeTest",
+   "Swept cable contact. Reject signed overflow and compare against $02AA.",
+   "code"
+  ],
+  [
+   37093,
+   "B0_DelayGenerator",
+   "Add to the scanner hold with saturation. Reduce later awards towards 15.",
+   "code"
+  ],
+  [
+   37122,
+   "B0_Hold_9102",
+   "Parallel hold-time helper. Requires a nonzero quota.",
+   "code"
+  ],
+  [
+   37151,
+   "B0_Hold_911F",
+   "Parallel hold-time helper. Requires a nonzero quota.",
+   "code"
+  ],
+  [
+   37310,
+   "Joint_91BE",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37333,
+   "Joint_91D5",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37347,
+   "Joint_91E3",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37361,
+   "Joint_91F1",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37375,
+   "Joint_91FF",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37412,
+   "Joint_9224",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37426,
+   "Joint_9232",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37440,
+   "Joint_9240",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37454,
+   "Joint_924E",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37507,
+   "Joint_9283",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37523,
+   "Joint_9293",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37530,
+   "Joint_929A",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37537,
+   "Joint_92A1",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37544,
+   "Joint_92A8",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37551,
+   "Joint_92AF",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37558,
+   "Joint_92B6",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37574,
+   "Joint_92C6",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37581,
+   "Joint_92CD",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37588,
+   "Joint_92D4",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37595,
+   "Joint_92DB",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37602,
+   "Joint_92E2",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37609,
+   "Joint_92E9",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37625,
+   "Joint_92F9",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37632,
+   "Joint_9300",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37639,
+   "Joint_9307",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37646,
+   "Joint_930E",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37653,
+   "Joint_9315",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37660,
+   "Joint_931C",
+   "Entry in the joint animation table. A zero time redirects to the following pointer.",
+   "table"
+  ],
+  [
+   37676,
+   "Data_JointFrames",
+   "Selectors $04..$27 for AT-ATs and $28..$43 for AT-STs.",
+   "table"
+  ],
+  [
+   37812,
+   "B0_Entry_93B4",
+   "Destination of the gate at B0:$85B3.",
+   "destination"
+  ],
+  [
+   38241,
+   "B0_InitCables",
+   "Initialise walker cable stock.",
+   "code"
+  ],
+  [
+   38251,
+   "B0_StockFromKills",
+   "Four plus floor(min(kills,25)/5), capped at nine. Clear the tally.",
+   "code"
+  ],
+  [
+   38288,
+   "B0_StepCable",
+   "Cable state dispatcher.",
+   "code"
+  ],
+  [
+   38342,
+   "B0_LaunchCable",
+   "Triple signed aim with a shift and an add.",
+   "code"
+  ],
+  [
+   38420,
+   "B0_Entry_9614",
+   "Destination of the gate at B0:$83DF.",
+   "destination"
+  ],
+  [
+   38445,
+   "B0_MissCable",
+   "First eligible miss with cable stock can play $09.",
+   "code"
+  ],
+  [
+   38475,
+   "CableMotion_00",
+   "Handler via B0:$9697 at index 0.",
+   "code"
+  ],
+  [
+   38478,
+   "CableMotion_02",
+   "Handler via B0:$9697 at index 2.",
+   "code"
+  ],
+  [
+   38493,
+   "CableMotion_01",
+   "Handler via B0:$9697 at index 1.",
+   "code"
+  ],
+  [
+   38536,
+   "B0_CableHeight",
+   "Approach $1300 using two arithmetic right shifts.",
+   "code"
+  ],
+  [
+   38551,
+   "Dispatch_CableMotion",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   38557,
+   "B0_Entry_969D",
+   "Destination of the gate at B0:$84FF.",
+   "destination"
+  ],
+  [
+   39189,
+   "B0_Entry_9915",
+   "Destination of the gate at B0:$8211.",
+   "destination"
+  ],
+  [
+   41885,
+   "L0_DrawProbes",
+   "Probe flight display list.",
+   "code"
+  ],
+  [
+   42056,
+   "L0_DrawWalkers",
+   "Walker flight display list.",
+   "code"
+  ],
+  [
+   42261,
+   "L0_DrawTies",
+   "TIE flight display list.",
+   "code"
+  ],
+  [
+   42489,
+   "L0_DrawRocks",
+   "Shared projectile projection runs via $81D2 even here.",
+   "code"
+  ],
+  [
+   42674,
+   "L0_DrawTally",
+   "Survival and opening bonus display.",
+   "code"
+  ],
+  [
+   43814,
+   "L0_WaveOrJedi",
+   "Wave display competes with the letter animation.",
+   "code"
+  ],
+  [
+   44154,
+   "L0_ResolveDamage",
+   "Consume pending damage and manage the fade.",
+   "code"
+  ],
+  [
+   44228,
+   "L0_CheckProtection",
+   "Test the three-byte JEDI timer.",
+   "code"
+  ],
+  [
+   44477,
+   "L0_RequestDamage",
+   "Latch one shield event.",
+   "code"
+  ],
+  [
+   44505,
+   "DO1GLW",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   44537,
+   "sw_VWGLW",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   44564,
+   "Dispatch_TrainingAction",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   44578,
+   "TrainingAction_06",
+   "Handler via L0:$AE14 at index 6.",
+   "code"
+  ],
+  [
+   44579,
+   "TrainingAction_00",
+   "Handler via L0:$AE14 at index 0.",
+   "code"
+  ],
+  [
+   44588,
+   "TrainingAction_01",
+   "Handler via L0:$AE14 at index 1.",
+   "code"
+  ],
+  [
+   44595,
+   "TrainingAction_02",
+   "Handler via L0:$AE14 at index 2.",
+   "code"
+  ],
+  [
+   44602,
+   "TrainingAction_03",
+   "Handler via L0:$AE14 at index 3.",
+   "code"
+  ],
+  [
+   44611,
+   "TrainingAction_04",
+   "Handler via L0:$AE14 at index 4.",
+   "code"
+  ],
+  [
+   44620,
+   "TrainingAction_05",
+   "Handler via L0:$AE14 at index 5.",
+   "code"
+  ],
+  [
+   45321,
+   "Dispatch_TrainingInit",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   45329,
+   "TrainingInit_00",
+   "Handler via L0:$B109 at index 0.",
+   "code"
+  ],
+  [
+   45358,
+   "TrainingInit_01",
+   "Handler via L0:$B109 at index 1.",
+   "code"
+  ],
+  [
+   45403,
+   "TrainingInit_02",
+   "Handler via L0:$B109 at index 2.",
+   "code"
+  ],
+  [
+   45410,
+   "TrainingInit_03",
+   "Handler via L0:$B109 at index 3.",
+   "code"
+  ],
+  [
+   45501,
+   "Dispatch_TrainingStep",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   45509,
+   "TrainingStep_00",
+   "Handler via L0:$B1BD at index 0.",
+   "code"
+  ],
+  [
+   45533,
+   "TrainingStep_01",
+   "Handler via L0:$B1BD at index 1.",
+   "code"
+  ],
+  [
+   45557,
+   "TrainingStep_02",
+   "Handler via L0:$B1BD at index 2.",
+   "code"
+  ],
+  [
+   45574,
+   "TrainingStep_03",
+   "Handler via L0:$B1BD at index 3.",
+   "code"
+  ],
+  [
+   45644,
+   "Dispatch_TrainingDisplay",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   45652,
+   "TrainingDisplay_00",
+   "Handler via L0:$B24C at index 0.",
+   "code"
+  ],
+  [
+   45659,
+   "TrainingDisplay_01",
+   "Handler via L0:$B24C at index 1.",
+   "code"
+  ],
+  [
+   45666,
+   "TrainingDisplay_02",
+   "Handler via L0:$B24C at index 2.",
+   "code"
+  ],
+  [
+   45670,
+   "TrainingDisplay_03",
+   "Handler via L0:$B24C at index 3.",
+   "code"
+  ],
+  [
+   46306,
+   "L0_SineLookup",
+   "Quarter-wave lookup with quadrant handling.",
+   "code"
+  ],
+  [
+   46334,
+   "Data_QuarterSine",
+   "Fixed-point quarter-wave values.",
+   "table"
+  ],
+  [
+   46533,
+   "L0_RandomPair",
+   "Read the hardware random source twice.",
+   "code"
+  ],
+  [
+   46618,
+   "ESB_TrickBonus",
+   "Increment the trick bonus, subject to its BCD limit.",
+   "code"
+  ],
+  [
+   46912,
+   "L0_Entry_B740",
+   "Destination of the gate at L1:$609C.",
+   "destination"
+  ],
+  [
+   47088,
+   "SPLASH",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   48668,
+   "AVG_MountainOutline",
+   "AVG picture block used by the display list.",
+   "avg"
+  ],
+  [
+   49268,
+   "AVG_Vader",
+   "AVG picture block used by the display list.",
+   "avg"
+  ],
+  [
+   49666,
+   "AVG_ShipProfile",
+   "AVG picture block used by the display list.",
+   "avg"
+  ],
+  [
+   50378,
+   "L0_SoundSend",
+   "Load a 14-try budget. Timeout substitutes zero before writing $4400.",
+   "code"
+  ],
+  [
+   50380,
+   "L0_SoundWait",
+   "Poll the interface status at $4401.",
+   "code"
+  ],
+  [
+   50394,
+   "L0_SoundGate",
+   "Return when $4CCA is nonzero, otherwise use the normal send path.",
+   "code"
+  ],
+  [
+   50400,
+   "L0_Sound_01",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50405,
+   "L0_Sound_02",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50410,
+   "L0_Sound_03",
+   "Direct. AT-AT body aim check 20, bank 0 $8F51",
+   "sound"
+  ],
+  [
+   50415,
+   "L0_Sound_04",
+   "Direct. Hoth one shield left",
+   "sound"
+  ],
+  [
+   50420,
+   "L0_Sound_05",
+   "Direct. First probe destroyed this game",
+   "sound"
+  ],
+  [
+   50425,
+   "L0_Sound_06",
+   "Direct. TIE enters pass-by range",
+   "sound"
+  ],
+  [
+   50430,
+   "L0_Sound_07",
+   "Direct. JEDI award except third letter",
+   "sound"
+  ],
+  [
+   50435,
+   "L0_Sound_08",
+   "Direct. Full transmission, second wave or later random pick",
+   "sound"
+  ],
+  [
+   50440,
+   "L0_Sound_09",
+   "Direct. First missed cable with stock remaining",
+   "sound"
+  ],
+  [
+   50445,
+   "L0_Sound_0A",
+   "Direct. First credit and exit update 50",
+   "sound"
+  ],
+  [
+   50450,
+   "L0_Sound_0B",
+   "Direct. Null speech queue entry",
+   "sound"
+  ],
+  [
+   50455,
+   "L0_Sound_0C",
+   "Direct. Wave tally entry",
+   "sound"
+  ],
+  [
+   50460,
+   "L0_Sound_0D",
+   "Direct. Start selection",
+   "sound"
+  ],
+  [
+   50465,
+   "L0_Sound_0E",
+   "Direct. Odd wave probe entry",
+   "sound"
+  ],
+  [
+   50470,
+   "L0_Sound_0F",
+   "Direct. Even wave probe entry",
+   "sound"
+  ],
+  [
+   50475,
+   "L0_Sound_10",
+   "Direct. Full transmission, third wave or later random pick",
+   "sound"
+  ],
+  [
+   50480,
+   "L0_Sound_11",
+   "Direct. Full transmission, later random pick",
+   "sound"
+  ],
+  [
+   50485,
+   "L0_Sound_12",
+   "Direct. Odd wave generator loss",
+   "sound"
+  ],
+  [
+   50490,
+   "L0_Sound_13",
+   "Direct. Skip pending speech at warnings and defeat",
+   "sound"
+  ],
+  [
+   50495,
+   "L0_Sound_14",
+   "Direct. Three letters held",
+   "sound"
+  ],
+  [
+   50500,
+   "L0_Sound_15",
+   "Direct. Even wave generator loss",
+   "sound"
+  ],
+  [
+   50505,
+   "L0_Sound_16",
+   "Direct. Full transmission, first wave or later random pick",
+   "sound"
+  ],
+  [
+   50510,
+   "L0_Sound_17",
+   "Direct. First generator damage before cable use",
+   "sound"
+  ],
+  [
+   50515,
+   "L0_Sound_18",
+   "Direct. Walker entry",
+   "sound"
+  ],
+  [
+   50520,
+   "L0_Sound_19",
+   "Direct. Repeat Hoth projectile impact",
+   "sound"
+  ],
+  [
+   50525,
+   "L0_Sound_1A",
+   "Direct. Hoth defeat",
+   "sound"
+  ],
+  [
+   50530,
+   "L0_Sound_1B",
+   "Direct. Space defeat",
+   "sound"
+  ],
+  [
+   50535,
+   "L0_Sound_1C",
+   "Direct. Wave one asteroid entry",
+   "sound"
+  ],
+  [
+   50540,
+   "L0_Sound_1D",
+   "Direct. First TIE impact warning",
+   "sound"
+  ],
+  [
+   50545,
+   "L0_Sound_1E",
+   "Direct. Post-game Hoth branch at $7491",
+   "sound"
+  ],
+  [
+   50550,
+   "L0_Sound_1F",
+   "Direct. Later odd wave asteroid entry, second cue",
+   "sound"
+  ],
+  [
+   50555,
+   "L0_Sound_20",
+   "Direct. End asteroid launches",
+   "sound"
+  ],
+  [
+   50560,
+   "L0_Sound_21",
+   "Direct. Space zero shields",
+   "sound"
+  ],
+  [
+   50565,
+   "L0_Sound_22",
+   "Direct. Later odd wave asteroid entry, first cue",
+   "sound"
+  ],
+  [
+   50570,
+   "L0_Sound_23",
+   "Direct. Hideout evacuation",
+   "sound"
+  ],
+  [
+   50575,
+   "L0_Sound_24",
+   "Direct. Falcon entry",
+   "sound"
+  ],
+  [
+   50580,
+   "L0_Sound_25",
+   "Direct. Phase 3 surviving projectile hit at $94C9, conditional test only",
+   "sound"
+  ],
+  [
+   50585,
+   "L0_Sound_26",
+   "Direct. Even wave asteroid entry",
+   "sound"
+  ],
+  [
+   50590,
+   "L0_Sound_27",
+   "Direct. Repeat space impact warning",
+   "sound"
+  ],
+  [
+   50595,
+   "L0_Sound_28",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50600,
+   "L0_Sound_29",
+   "Direct. Asteroid music",
+   "sound"
+  ],
+  [
+   50605,
+   "L0_Sound_2A",
+   "Direct. JEDI set complete",
+   "sound"
+  ],
+  [
+   50610,
+   "L0_Sound_2B",
+   "Direct. Walker music",
+   "sound"
+  ],
+  [
+   50615,
+   "L0_Sound_2C",
+   "Direct. Falcon music",
+   "sound"
+  ],
+  [
+   50620,
+   "L0_Sound_2D",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50625,
+   "L0_Sound_2E",
+   "Direct. Probe music",
+   "sound"
+  ],
+  [
+   50630,
+   "L0_Sound_2F",
+   "Direct. Executor flyby",
+   "sound"
+  ],
+  [
+   50635,
+   "L0_Sound_30",
+   "Direct. Post-game branch at $7494",
+   "sound"
+  ],
+  [
+   50640,
+   "L0_Sound_31",
+   "Direct. Initials entry",
+   "sound"
+  ],
+  [
+   50645,
+   "L0_Sound_32",
+   "Gated. Walker proximity",
+   "sound"
+  ],
+  [
+   50650,
+   "L0_Sound_33",
+   "Gated. Final generator loss",
+   "sound"
+  ],
+  [
+   50655,
+   "L0_Sound_34",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50660,
+   "L0_Sound_35",
+   "Gated. TIE approach",
+   "sound"
+  ],
+  [
+   50665,
+   "L0_Sound_36",
+   "Direct. TIE flyby stop",
+   "sound"
+  ],
+  [
+   50670,
+   "L0_Sound_37",
+   "Gated. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50675,
+   "L0_Sound_38",
+   "Gated. Confirm END on roster",
+   "sound"
+  ],
+  [
+   50680,
+   "L0_Sound_39",
+   "Gated. TIE receding",
+   "sound"
+  ],
+  [
+   50685,
+   "L0_Sound_3A",
+   "Gated. Impact and shield loss",
+   "sound"
+  ],
+  [
+   50690,
+   "L0_Sound_3B",
+   "Gated. Projectile or transmission interception and RUB",
+   "sound"
+  ],
+  [
+   50695,
+   "L0_Sound_3C",
+   "Gated. ST and TIE destruction",
+   "sound"
+  ],
+  [
+   50700,
+   "L0_Sound_3D",
+   "Gated. Probe and TIE cannon",
+   "sound"
+  ],
+  [
+   50705,
+   "L0_Sound_3E",
+   "Gated. Cannon mask stop",
+   "sound"
+  ],
+  [
+   50710,
+   "L0_Sound_3F",
+   "Gated. Falcon laser and initials selection",
+   "sound"
+  ],
+  [
+   50715,
+   "L0_Sound_40",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50720,
+   "L0_Sound_41",
+   "Gated. Walker cannon",
+   "sound"
+  ],
+  [
+   50725,
+   "L0_Sound_42",
+   "Gated. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   50730,
+   "L0_Sound_43",
+   "Gated. Transmission launched",
+   "sound"
+  ],
+  [
+   50735,
+   "L0_Sound_44",
+   "Direct. Last transmission intercepted",
+   "sound"
+  ],
+  [
+   50740,
+   "L0_Sound_45",
+   "Gated. Evacuation effect",
+   "sound"
+  ],
+  [
+   50745,
+   "L0_Sound_46",
+   "Gated. Transmission received",
+   "sound"
+  ],
+  [
+   50750,
+   "L0_Sound_47",
+   "Gated. Executor flyby effect",
+   "sound"
+  ],
+  [
+   50755,
+   "L0_Sound_48",
+   "Gated. Generator damage",
+   "sound"
+  ],
+  [
+   50760,
+   "L0_Sound_49",
+   "Gated. Rock contact",
+   "sound"
+  ],
+  [
+   50765,
+   "L0_Sound_4A",
+   "Gated. Falcon escape",
+   "sound"
+  ],
+  [
+   50770,
+   "L0_Sound_4B",
+   "Gated. Cable launched",
+   "sound"
+  ],
+  [
+   50775,
+   "L0_Sound_4C",
+   "Gated. Trick flying",
+   "sound"
+  ],
+  [
+   50780,
+   "L0_Sound_4D",
+   "Gated. Hoth laser",
+   "sound"
+  ],
+  [
+   50785,
+   "L0_Sound_4E",
+   "Gated. Probe destruction",
+   "sound"
+  ],
+  [
+   50790,
+   "L0_Sound_4F",
+   "Gated. Cable contact",
+   "sound"
+  ],
+  [
+   50795,
+   "L0_Sound_50",
+   "Gated. JEDI timer warning",
+   "sound"
+  ],
+  [
+   50800,
+   "L0_Sound_51",
+   "Gated. AT-AT destruction",
+   "sound"
+  ],
+  [
+   50805,
+   "L0_Sound_52",
+   "Direct. JEDI countdown underflow. Sound CPU table word at $FFF0 is $9CA7. Audible effect unresolved.",
+   "sound"
+  ],
+  [
+   50810,
+   "COINS",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   51975,
+   "L0_Entry_CB07",
+   "Destination of the gate at L1:$6030.",
+   "destination"
+  ],
+  [
+   52001,
+   "L0_Entry_CB21",
+   "Destination of the gate at L1:$6036.",
+   "destination"
+  ],
+  [
+   52039,
+   "L0_Entry_CB47",
+   "Destination of the gate at L1:$603C.",
+   "destination"
+  ],
+  [
+   52051,
+   "L0_Entry_CB53",
+   "Destination of the gate at L1:$6042.",
+   "destination"
+  ],
+  [
+   52097,
+   "L0_Entry_CB81",
+   "Destination of the gate at L1:$6048.",
+   "destination"
+  ],
+  [
+   52143,
+   "L0_Entry_CBAF",
+   "Destination of the gate at L1:$604E.",
+   "destination"
+  ],
+  [
+   52165,
+   "L0_Entry_CBC5",
+   "Destination of the gate at L1:$6054.",
+   "destination"
+  ],
+  [
+   52188,
+   "L0_Entry_CBDC",
+   "Destination of the gate at L1:$605A.",
+   "destination"
+  ],
+  [
+   52285,
+   "L0_Entry_CC3D",
+   "Destination of the gate at L1:$6060.",
+   "destination"
+  ],
+  [
+   52312,
+   "L0_Entry_CC58",
+   "Destination of the gate at L1:$6066.",
+   "destination"
+  ],
+  [
+   58934,
+   "L0_Entry_E636",
+   "Destination of the gate at L1:$606C.",
+   "destination"
+  ],
+  [
+   58938,
+   "L0_Entry_E63A",
+   "Destination of the gate at L1:$6072.",
+   "destination"
+  ],
+  [
+   58942,
+   "L0_Entry_E63E",
+   "Destination of the gate at L1:$6078.",
+   "destination"
+  ],
+  [
+   58990,
+   "L0_Entry_E66E",
+   "Destination of the gate at L1:$607E.",
+   "destination"
+  ],
+  [
+   59023,
+   "L0_Entry_E68F",
+   "Destination of the gate at L1:$6084.",
+   "destination"
+  ],
+  [
+   59052,
+   "L0_Entry_E6AC",
+   "Destination of the gate at L1:$6090.",
+   "destination"
+  ],
+  [
+   59080,
+   "L0_Entry_E6C8",
+   "Destination of the gate at L1:$6096.",
+   "destination"
+  ],
+  [
+   60032,
+   "L0_InterruptBody",
+   "Service cabinet inputs and hardware. DP is set to $48.",
+   "code"
+  ],
+  [
+   60130,
+   "L0_InputEdges",
+   "ANDA <$35 then STA <$33. IDA hid the operand and the following opcode as IRQ_0. The real IRQ vector points at $6005.",
+   "code"
+  ],
+  [
+   60910,
+   "L0_RESET",
+   "Reset vector on page zero.",
+   "code"
+  ],
+  [
+   62354,
+   "L0_Entry_F392",
+   "Destination of the gate at L1:$6024.",
+   "destination"
+  ],
+  [
+   65522,
+   "L0_Vectors",
+   "6809 exception vectors, big-endian.",
+   "table"
+  ],
+  [
+   90117,
+   "L1_ALT_IRQ",
+   "Interrupt on page one. Service via the latch.",
+   "code"
+  ],
+  [
+   90123,
+   "L1_CallOtherPage",
+   "Clear carry into the latch, transfer via the saved PC and return.",
+   "code"
+  ],
+  [
+   90136,
+   "Gate_6018_L0_EA80",
+   "Transfer to L0:$EA80 L0_InterruptBody.",
+   "gate"
+  ],
+  [
+   90142,
+   "Gate_601E_L0_EDEE",
+   "Transfer to L0:$EDEE L0_RESET.",
+   "gate"
+  ],
+  [
+   90148,
+   "Gate_6024_L0_F392",
+   "Transfer to L0:$F392 L0_Entry_F392.",
+   "gate"
+  ],
+  [
+   90154,
+   "Gate_602A_L0_MainLoop",
+   "Transfer to L0:$61B6 L0_MainLoop.",
+   "gate"
+  ],
+  [
+   90160,
+   "Gate_6030_L0_CB07",
+   "Transfer to L0:$CB07 L0_Entry_CB07.",
+   "gate"
+  ],
+  [
+   90166,
+   "Gate_6036_L0_CB21",
+   "Transfer to L0:$CB21 L0_Entry_CB21.",
+   "gate"
+  ],
+  [
+   90172,
+   "Gate_603C_L0_CB47",
+   "Transfer to L0:$CB47 L0_Entry_CB47.",
+   "gate"
+  ],
+  [
+   90178,
+   "Gate_6042_L0_CB53",
+   "Transfer to L0:$CB53 L0_Entry_CB53.",
+   "gate"
+  ],
+  [
+   90184,
+   "Gate_6048_L0_CB81",
+   "Transfer to L0:$CB81 L0_Entry_CB81.",
+   "gate"
+  ],
+  [
+   90190,
+   "Gate_604E_L0_CBAF",
+   "Transfer to L0:$CBAF L0_Entry_CBAF.",
+   "gate"
+  ],
+  [
+   90196,
+   "Gate_6054_L0_CBC5",
+   "Transfer to L0:$CBC5 L0_Entry_CBC5.",
+   "gate"
+  ],
+  [
+   90202,
+   "Gate_605A_L0_CBDC",
+   "Transfer to L0:$CBDC L0_Entry_CBDC.",
+   "gate"
+  ],
+  [
+   90208,
+   "Gate_6060_L0_CC3D",
+   "Transfer to L0:$CC3D L0_Entry_CC3D.",
+   "gate"
+  ],
+  [
+   90214,
+   "Gate_6066_L0_CC58",
+   "Transfer to L0:$CC58 L0_Entry_CC58.",
+   "gate"
+  ],
+  [
+   90220,
+   "Gate_606C_L0_E636",
+   "Transfer to L0:$E636 L0_Entry_E636.",
+   "gate"
+  ],
+  [
+   90226,
+   "Gate_6072_L0_E63A",
+   "Transfer to L0:$E63A L0_Entry_E63A.",
+   "gate"
+  ],
+  [
+   90232,
+   "Gate_6078_L0_E63E",
+   "Transfer to L0:$E63E L0_Entry_E63E.",
+   "gate"
+  ],
+  [
+   90238,
+   "Gate_607E_L0_E66E",
+   "Transfer to L0:$E66E L0_Entry_E66E.",
+   "gate"
+  ],
+  [
+   90244,
+   "Gate_6084_L0_E68F",
+   "Transfer to L0:$E68F L0_Entry_E68F.",
+   "gate"
+  ],
+  [
+   90250,
+   "Gate_608A_L0_E68F",
+   "Transfer to L0:$E68F L0_Entry_E68F.",
+   "gate"
+  ],
+  [
+   90256,
+   "Gate_6090_L0_E6AC",
+   "Transfer to L0:$E6AC L0_Entry_E6AC.",
+   "gate"
+  ],
+  [
+   90262,
+   "Gate_6096_L0_E6C8",
+   "Transfer to L0:$E6C8 L0_Entry_E6C8.",
+   "gate"
+  ],
+  [
+   90268,
+   "Gate_609C_L0_B740",
+   "Transfer to L0:$B740 L0_Entry_B740.",
+   "gate"
+  ],
+  [
+   90756,
+   "L1_MathStart",
+   "Start the mathbox by writing A to $4700.",
+   "code"
+  ],
+  [
+   90759,
+   "L1_MathWait",
+   "Poll bit 7 of $4320 until the mathbox completes.",
+   "code"
+  ],
+  [
+   90765,
+   "L1_UnitMatrix",
+   "Initialise the matrix starting before U.",
+   "code"
+  ],
+  [
+   90929,
+   "IS2UV",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   91340,
+   "L1_ToBCD",
+   "Binary to packed decimal conversion.",
+   "code"
+  ],
+  [
+   91409,
+   "L1_RandomPair",
+   "Alternate random helper.",
+   "code"
+  ],
+  [
+   91424,
+   "L1_SoundSend",
+   "Same transmit loop as L0 $C4CA.",
+   "code"
+  ],
+  [
+   91440,
+   "L1_SoundGate",
+   "Conditional send path through $4CCA.",
+   "code"
+  ],
+  [
+   91446,
+   "L1_Sound_01",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91451,
+   "L1_Sound_02",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91456,
+   "L1_Sound_03",
+   "Direct. AT-AT body aim check 20, bank 0 $8F51",
+   "sound"
+  ],
+  [
+   91461,
+   "L1_Sound_04",
+   "Direct. Hoth one shield left",
+   "sound"
+  ],
+  [
+   91466,
+   "L1_Sound_05",
+   "Direct. First probe destroyed this game",
+   "sound"
+  ],
+  [
+   91471,
+   "L1_Sound_06",
+   "Direct. TIE enters pass-by range",
+   "sound"
+  ],
+  [
+   91476,
+   "L1_Sound_07",
+   "Direct. JEDI award except third letter",
+   "sound"
+  ],
+  [
+   91481,
+   "L1_Sound_08",
+   "Direct. Full transmission, second wave or later random pick",
+   "sound"
+  ],
+  [
+   91486,
+   "L1_Sound_09",
+   "Direct. First missed cable with stock remaining",
+   "sound"
+  ],
+  [
+   91491,
+   "L1_Sound_0A",
+   "Direct. First credit and exit update 50",
+   "sound"
+  ],
+  [
+   91496,
+   "L1_Sound_0B",
+   "Direct. Null speech queue entry",
+   "sound"
+  ],
+  [
+   91501,
+   "L1_Sound_0C",
+   "Direct. Wave tally entry",
+   "sound"
+  ],
+  [
+   91506,
+   "L1_Sound_0D",
+   "Direct. Start selection",
+   "sound"
+  ],
+  [
+   91511,
+   "L1_Sound_0E",
+   "Direct. Odd wave probe entry",
+   "sound"
+  ],
+  [
+   91516,
+   "L1_Sound_0F",
+   "Direct. Even wave probe entry",
+   "sound"
+  ],
+  [
+   91521,
+   "L1_Sound_10",
+   "Direct. Full transmission, third wave or later random pick",
+   "sound"
+  ],
+  [
+   91526,
+   "L1_Sound_11",
+   "Direct. Full transmission, later random pick",
+   "sound"
+  ],
+  [
+   91531,
+   "L1_Sound_12",
+   "Direct. Odd wave generator loss",
+   "sound"
+  ],
+  [
+   91536,
+   "L1_Sound_13",
+   "Direct. Skip pending speech at warnings and defeat",
+   "sound"
+  ],
+  [
+   91541,
+   "L1_Sound_14",
+   "Direct. Three letters held",
+   "sound"
+  ],
+  [
+   91546,
+   "L1_Sound_15",
+   "Direct. Even wave generator loss",
+   "sound"
+  ],
+  [
+   91551,
+   "L1_Sound_16",
+   "Direct. Full transmission, first wave or later random pick",
+   "sound"
+  ],
+  [
+   91556,
+   "L1_Sound_17",
+   "Direct. First generator damage before cable use",
+   "sound"
+  ],
+  [
+   91561,
+   "L1_Sound_18",
+   "Direct. Walker entry",
+   "sound"
+  ],
+  [
+   91566,
+   "L1_Sound_19",
+   "Direct. Repeat Hoth projectile impact",
+   "sound"
+  ],
+  [
+   91571,
+   "L1_Sound_1A",
+   "Direct. Hoth defeat",
+   "sound"
+  ],
+  [
+   91576,
+   "L1_Sound_1B",
+   "Direct. Space defeat",
+   "sound"
+  ],
+  [
+   91581,
+   "L1_Sound_1C",
+   "Direct. Wave one asteroid entry",
+   "sound"
+  ],
+  [
+   91586,
+   "L1_Sound_1D",
+   "Direct. First TIE impact warning",
+   "sound"
+  ],
+  [
+   91591,
+   "L1_Sound_1E",
+   "Direct. Post-game Hoth branch at $7491",
+   "sound"
+  ],
+  [
+   91596,
+   "L1_Sound_1F",
+   "Direct. Later odd wave asteroid entry, second cue",
+   "sound"
+  ],
+  [
+   91601,
+   "L1_Sound_20",
+   "Direct. End asteroid launches",
+   "sound"
+  ],
+  [
+   91606,
+   "L1_Sound_21",
+   "Direct. Space zero shields",
+   "sound"
+  ],
+  [
+   91611,
+   "L1_Sound_22",
+   "Direct. Later odd wave asteroid entry, first cue",
+   "sound"
+  ],
+  [
+   91616,
+   "L1_Sound_23",
+   "Direct. Hideout evacuation",
+   "sound"
+  ],
+  [
+   91621,
+   "L1_Sound_24",
+   "Direct. Falcon entry",
+   "sound"
+  ],
+  [
+   91626,
+   "L1_Sound_25",
+   "Direct. Phase 3 surviving projectile hit at $94C9, conditional test only",
+   "sound"
+  ],
+  [
+   91631,
+   "L1_Sound_26",
+   "Direct. Even wave asteroid entry",
+   "sound"
+  ],
+  [
+   91636,
+   "L1_Sound_27",
+   "Direct. Repeat space impact warning",
+   "sound"
+  ],
+  [
+   91641,
+   "L1_Sound_28",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91646,
+   "L1_Sound_29",
+   "Direct. Asteroid music",
+   "sound"
+  ],
+  [
+   91651,
+   "L1_Sound_2A",
+   "Direct. JEDI set complete",
+   "sound"
+  ],
+  [
+   91656,
+   "L1_Sound_2B",
+   "Direct. Walker music",
+   "sound"
+  ],
+  [
+   91661,
+   "L1_Sound_2C",
+   "Direct. Falcon music",
+   "sound"
+  ],
+  [
+   91666,
+   "L1_Sound_2D",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91671,
+   "L1_Sound_2E",
+   "Direct. Probe music",
+   "sound"
+  ],
+  [
+   91676,
+   "L1_Sound_2F",
+   "Direct. Executor flyby",
+   "sound"
+  ],
+  [
+   91681,
+   "L1_Sound_30",
+   "Direct. Post-game branch at $7494",
+   "sound"
+  ],
+  [
+   91686,
+   "L1_Sound_31",
+   "Direct. Initials entry",
+   "sound"
+  ],
+  [
+   91691,
+   "L1_Sound_32",
+   "Gated. Walker proximity",
+   "sound"
+  ],
+  [
+   91696,
+   "L1_Sound_33",
+   "Gated. Final generator loss",
+   "sound"
+  ],
+  [
+   91701,
+   "L1_Sound_34",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91706,
+   "L1_Sound_35",
+   "Gated. TIE approach",
+   "sound"
+  ],
+  [
+   91711,
+   "L1_Sound_36",
+   "Direct. TIE flyby stop",
+   "sound"
+  ],
+  [
+   91716,
+   "L1_Sound_37",
+   "Gated. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91721,
+   "L1_Sound_38",
+   "Gated. Confirm END on roster",
+   "sound"
+  ],
+  [
+   91726,
+   "L1_Sound_39",
+   "Gated. TIE receding",
+   "sound"
+  ],
+  [
+   91731,
+   "L1_Sound_3A",
+   "Gated. Impact and shield loss",
+   "sound"
+  ],
+  [
+   91736,
+   "L1_Sound_3B",
+   "Gated. Projectile or transmission interception and RUB",
+   "sound"
+  ],
+  [
+   91741,
+   "L1_Sound_3C",
+   "Gated. ST and TIE destruction",
+   "sound"
+  ],
+  [
+   91746,
+   "L1_Sound_3D",
+   "Gated. Probe and TIE cannon",
+   "sound"
+  ],
+  [
+   91751,
+   "L1_Sound_3E",
+   "Gated. Cannon mask stop",
+   "sound"
+  ],
+  [
+   91756,
+   "L1_Sound_3F",
+   "Gated. Falcon laser and initials selection",
+   "sound"
+  ],
+  [
+   91761,
+   "L1_Sound_40",
+   "Direct. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91766,
+   "L1_Sound_41",
+   "Gated. Walker cannon",
+   "sound"
+  ],
+  [
+   91771,
+   "L1_Sound_42",
+   "Gated. No call identified in the native inventory.",
+   "sound"
+  ],
+  [
+   91776,
+   "L1_Sound_43",
+   "Gated. Transmission launched",
+   "sound"
+  ],
+  [
+   91781,
+   "L1_Sound_44",
+   "Direct. Last transmission intercepted",
+   "sound"
+  ],
+  [
+   91786,
+   "L1_Sound_45",
+   "Gated. Evacuation effect",
+   "sound"
+  ],
+  [
+   91791,
+   "L1_Sound_46",
+   "Gated. Transmission received",
+   "sound"
+  ],
+  [
+   91796,
+   "L1_Sound_47",
+   "Gated. Executor flyby effect",
+   "sound"
+  ],
+  [
+   91801,
+   "L1_Sound_48",
+   "Gated. Generator damage",
+   "sound"
+  ],
+  [
+   91806,
+   "L1_Sound_49",
+   "Gated. Rock contact",
+   "sound"
+  ],
+  [
+   91811,
+   "L1_Sound_4A",
+   "Gated. Falcon escape",
+   "sound"
+  ],
+  [
+   91816,
+   "L1_Sound_4B",
+   "Gated. Cable launched",
+   "sound"
+  ],
+  [
+   91821,
+   "L1_Sound_4C",
+   "Gated. Trick flying",
+   "sound"
+  ],
+  [
+   91826,
+   "L1_Sound_4D",
+   "Gated. Hoth laser",
+   "sound"
+  ],
+  [
+   91831,
+   "L1_Sound_4E",
+   "Gated. Probe destruction",
+   "sound"
+  ],
+  [
+   91836,
+   "L1_Sound_4F",
+   "Gated. Cable contact",
+   "sound"
+  ],
+  [
+   91841,
+   "L1_Sound_50",
+   "Gated. JEDI timer warning",
+   "sound"
+  ],
+  [
+   91846,
+   "L1_Sound_51",
+   "Gated. AT-AT destruction",
+   "sound"
+  ],
+  [
+   91851,
+   "L1_Sound_52",
+   "Direct. JEDI countdown underflow. Sound CPU table word at $FFF0 is $9CA7. Audible effect unresolved.",
+   "sound"
+  ],
+  [
+   91856,
+   "L1_Entry_66D0",
+   "Destination of the gate at L0:$60F0.",
+   "destination"
+  ],
+  [
+   94507,
+   "L1_Entry_712B",
+   "Destination of the gate at L0:$6120.",
+   "destination"
+  ],
+  [
+   95113,
+   "L1_Entry_7389",
+   "Destination of the gate at L0:$6126.",
+   "destination"
+  ],
+  [
+   95193,
+   "L1_Entry_73D9",
+   "Destination of the gate at L0:$612C.",
+   "destination"
+  ],
+  [
+   95399,
+   "L1_Entry_74A7",
+   "Destination of the gate at L0:$6132.",
+   "destination"
+  ],
+  [
+   95521,
+   "L1_Entry_7521",
+   "Destination of the gate at L0:$6138.",
+   "destination"
+  ],
+  [
+   95567,
+   "L1_Entry_754F",
+   "Destination of the gate at L0:$613E.",
+   "destination"
+  ],
+  [
+   95606,
+   "L1_Entry_7576",
+   "Destination of the gate at L0:$6144.",
+   "destination"
+  ],
+  [
+   95886,
+   "L1_Entry_768E",
+   "Destination of the gate at L0:$614A.",
+   "destination"
+  ],
+  [
+   95906,
+   "L1_Entry_76A2",
+   "Destination of the gate at L0:$6150.",
+   "destination"
+  ],
+  [
+   95917,
+   "L1_Entry_76AD",
+   "Destination of the gate at L0:$6156.",
+   "destination"
+  ],
+  [
+   96062,
+   "L1_Entry_773E",
+   "Destination of the gate at L0:$615C.",
+   "destination"
+  ],
+  [
+   96395,
+   "L1_Entry_788B",
+   "Destination of the gate at L0:$6162.",
+   "destination"
+  ],
+  [
+   96684,
+   "L1_Entry_79AC",
+   "Destination of the gate at L0:$6168.",
+   "destination"
+  ],
+  [
+   96934,
+   "L1_Entry_7AA6",
+   "Destination of the gate at L0:$616E.",
+   "destination"
+  ],
+  [
+   96969,
+   "L1_Entry_7AC9",
+   "Destination of the gate at L0:$6174.",
+   "destination"
+  ],
+  [
+   96999,
+   "L1_Entry_7AE7",
+   "Destination of the gate at L0:$617A.",
+   "destination"
+  ],
+  [
+   97295,
+   "L1_Entry_7C0F",
+   "Destination of the gate at L0:$6180.",
+   "destination"
+  ],
+  [
+   98752,
+   "Via_B1_81C0",
+   "Transfer to B1:$8FF7 B1_WalkerFireB.",
+   "gate"
+  ],
+  [
+   98788,
+   "Via_B1_81E4",
+   "Transfer to B1:$9573 B1_AwardLetter.",
+   "gate"
+  ],
+  [
+   99763,
+   "Via_B1_85B3",
+   "Transfer to B0:$93B4 B0_Entry_93B4.",
+   "gate"
+  ],
+  [
+   99820,
+   "B1_Entry_85EC",
+   "Destination of the gate at B0:$85DA.",
+   "destination"
+  ],
+  [
+   99951,
+   "B1_Entry_866F",
+   "Destination of the gate at B0:$822F.",
+   "destination"
+  ],
+  [
+   100065,
+   "B1_Entry_86E1",
+   "Destination of the gate at B0:$8514.",
+   "destination"
+  ],
+  [
+   100339,
+   "Dispatch_ScoutMotion",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   100371,
+   "ScoutMotion_00",
+   "Handler via B1:$87F3 at index 0.",
+   "code"
+  ],
+  [
+   100375,
+   "ScoutMotion_01",
+   "Handler via B1:$87F3 at index 1.",
+   "code"
+  ],
+  [
+   100403,
+   "ScoutMotion_02",
+   "Handler via B1:$87F3 at index 2.",
+   "code"
+  ],
+  [
+   100434,
+   "ScoutMotion_03",
+   "Handler via B1:$87F3 at index 3.",
+   "code"
+  ],
+  [
+   100438,
+   "ScoutMotion_04",
+   "Handler via B1:$87F3 at index 4.",
+   "code"
+  ],
+  [
+   100466,
+   "ScoutMotion_05",
+   "Handler via B1:$87F3 at index 5.",
+   "code"
+  ],
+  [
+   100503,
+   "ScoutMotion_06",
+   "Handler via B1:$87F3 at index 6.",
+   "code"
+  ],
+  [
+   100605,
+   "B1_Entry_88FD",
+   "Destination of the gate at B0:$8550.",
+   "destination"
+  ],
+  [
+   101210,
+   "ATST_Slots",
+   "Three walker slots, each with 2 leg selectors.",
+   "table"
+  ],
+  [
+   101216,
+   "ATST_Slot0",
+   "One descriptor per leg.",
+   "table"
+  ],
+  [
+   101220,
+   "ATST_Slot1",
+   "One descriptor per leg.",
+   "table"
+  ],
+  [
+   101224,
+   "ATST_Slot2",
+   "One descriptor per leg.",
+   "table"
+  ],
+  [
+   101228,
+   "ATST_Leg_8B6C",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   101233,
+   "ATST_Leg_8B71",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   101238,
+   "ATST_Leg_8B76",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   101243,
+   "ATST_Leg_8B7B",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   101248,
+   "ATST_Leg_8B80",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   101253,
+   "ATST_Leg_8B85",
+   "Leg descriptor with one byte and two signed words.",
+   "table"
+  ],
+  [
+   101539,
+   "Data_ScoutOffsets",
+   "Four groups of four signed XYZ triples.",
+   "table"
+  ],
+  [
+   101700,
+   "B1_ScoutDistance",
+   "AT-ST range calculation.",
+   "code"
+  ],
+  [
+   101763,
+   "B1_ScoutBody",
+   "Body candidate test.",
+   "code"
+  ],
+  [
+   101846,
+   "B1_ScoutFace",
+   "Check the forward-facing detail.",
+   "code"
+  ],
+  [
+   101939,
+   "B1_DestroyScout",
+   "Award 50 while quota remains, otherwise 500. Send $3C.",
+   "code"
+  ],
+  [
+   102005,
+   "B1_ScoutBurst",
+   "Sound command $3C on destruction.",
+   "code"
+  ],
+  [
+   102008,
+   "B1_CountScout",
+   "Saturate at 50 and handle quota completion.",
+   "code"
+  ],
+  [
+   102130,
+   "Shot_MotionTable",
+   "Five projectile handlers. The last four slots share a target.",
+   "table"
+  ],
+  [
+   102140,
+   "ESB_InitEnemyShots",
+   "Prepare six eight-byte records for the common weapons system.",
+   "code"
+  ],
+  [
+   102166,
+   "B1_TieFire",
+   "TIE launch path.",
+   "code"
+  ],
+  [
+   102274,
+   "B1_TieShotCue",
+   "Fire effect $3D.",
+   "code"
+  ],
+  [
+   102283,
+   "B1_WalkerFireA",
+   "AT-AT cannon via $84F0.",
+   "code"
+  ],
+  [
+   102391,
+   "B1_WalkerFireB",
+   "AT-ST cannon via $81C0.",
+   "code"
+  ],
+  [
+   102499,
+   "B1_ProbeFire",
+   "Apply cooldown, probability and slot ceiling.",
+   "code"
+  ],
+  [
+   102607,
+   "B1_AllocateShot",
+   "Search from the last allowed shot slot down to $4900.",
+   "code"
+  ],
+  [
+   102628,
+   "Data_FireRates",
+   "17 rows of delay, threshold, maximum slot pointer.",
+   "table"
+  ],
+  [
+   102696,
+   "Data_ProbeRates",
+   "16 rows with the same four-byte format.",
+   "table"
+  ],
+  [
+   102760,
+   "ESB_Spread",
+   "Test the low five random bits against the current hardness.",
+   "code"
+  ],
+  [
+   102789,
+   "B1_StepShots",
+   "Update six shared enemy projectile records.",
+   "code"
+  ],
+  [
+   102850,
+   "Handler_B1_91C2",
+   "Handler via B1:$8EF2.",
+   "code"
+  ],
+  [
+   102853,
+   "B1_ContractShot",
+   "Aim towards the transformed player position.",
+   "code"
+  ],
+  [
+   102955,
+   "B1_ProjectShots",
+   "Project and test active enemy fire.",
+   "code"
+  ],
+  [
+   103384,
+   "B1_ShotScale",
+   "Normalize projected depth for display.",
+   "code"
+  ],
+  [
+   103556,
+   "B1_ShotImpact",
+   "Damage and warning logic.",
+   "code"
+  ],
+  [
+   103587,
+   "B1_ShotWarning",
+   "Check damage, shield state and the warning latch before choosing a cue.",
+   "code"
+  ],
+  [
+   103625,
+   "B1_RockShotCue",
+   "Command $25 requires a surviving projectile in phase 3. Observed with a forced handoff.",
+   "code"
+  ],
+  [
+   103682,
+   "B1_InterceptShot",
+   "Projectile interception path.",
+   "code"
+  ],
+  [
+   103777,
+   "B1_Entry_9561",
+   "Destination of the gate at B0:$842D.",
+   "destination"
+  ],
+  [
+   103795,
+   "B1_AwardLetter",
+   "Select the phase bit or next sequential bit. A full set adds 20,000.",
+   "code"
+  ],
+  [
+   103921,
+   "B1_TickProtection",
+   "Subtract the indexed amount from the 24-bit timer with borrow.",
+   "code"
+  ],
+  [
+   103978,
+   "B1_ProtectionExpired",
+   "Negative result clears all three bytes and calls $C675. This is command $52.",
+   "code"
+  ],
+  [
+   103999,
+   "B1_ProtectionWarning",
+   "One-time command $50 when the high word is between 1 and $005F.",
+   "code"
+  ],
+  [
+   104005,
+   "B1_AutoIntercept",
+   "Set $4C84 from the timer and animation stage.",
+   "code"
+  ],
+  [
+   104027,
+   "Data_ProtectionSteps",
+   "Four big-endian timer decrements by completed set count.",
+   "table"
+  ],
+  [
+   104035,
+   "B1_DrawJedi",
+   "Letter animation, protection word and duration bars.",
+   "code"
+  ],
+  [
+   104773,
+   "Data_JediPoints",
+   "Six Y,X points per letter, four letters.",
+   "table"
+  ],
+  [
+   104899,
+   "B1_Entry_99C3",
+   "Destination of the gate at B0:$8286.",
+   "destination"
+  ],
+  [
+   104919,
+   "B1_InitGenerator",
+   "Initialise the four-module power generator.",
+   "code"
+  ],
+  [
+   104952,
+   "B1_Entry_99F8",
+   "Destination of the gate at B0:$8274.",
+   "destination"
+  ],
+  [
+   104974,
+   "B1_Entry_9A0E",
+   "Destination of the gate at B0:$82CB.",
+   "destination"
+  ],
+  [
+   105440,
+   "B1_StepScanner",
+   "Use up the hold counter before advancing. Check the descending signed thresholds.",
+   "code"
+  ],
+  [
+   105556,
+   "Data_GeneratorThresholds",
+   "Signed words indexed in reverse order by modules remaining. X starts at $9C52. ABX adds twice the remaining count, so the first actual word is at $9C54.",
+   "table"
+  ],
+  [
+   105662,
+   "B1_FadeGenerator",
+   "Reduce the previous intensity by eight and saturate at zero.",
+   "code"
+  ],
+  [
+   105678,
+   "B1_GeneratorCaption",
+   "Select by remaining modules and counter bits.",
+   "code"
+  ],
+  [
+   107558,
+   "Vertices_00",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   107876,
+   "Vertices_01",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   107990,
+   "Vertices_02",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108104,
+   "Vertices_03",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108278,
+   "Vertices_04",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108392,
+   "Vertices_05",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108428,
+   "Vertices_06",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108548,
+   "Vertices_08",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108584,
+   "Vertices_09",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108608,
+   "Vertices_10",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108632,
+   "Vertices_11",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108656,
+   "Vertices_12",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108680,
+   "Vertices_13",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108704,
+   "Vertices_14",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108728,
+   "Vertices_15",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108752,
+   "Vertices_16",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108776,
+   "Vertices_17",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108884,
+   "Vertices_19",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108890,
+   "Vertices_20",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108938,
+   "Vertices_21",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   108974,
+   "Vertices_22",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109022,
+   "Vertices_23",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109166,
+   "Vertices_24",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109292,
+   "Vertices_27",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109298,
+   "Vertices_28",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109346,
+   "Vertices_29",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109394,
+   "Vertices_30",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109442,
+   "Vertices_31",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109496,
+   "Vertices_32",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109640,
+   "Vertices_33",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109784,
+   "Vertices_34",
+   "Signed X,Y,Z triples. Shared model pointers can refer to the same vertices.",
+   "table"
+  ],
+  [
+   109928,
+   "Draw_Model_00",
+   "TIE. Vector writer for model ID 0. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   111651,
+   "Draw_Model_01",
+   "TIE fragment. Vector writer for model ID 1, 2. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   112282,
+   "Draw_Model_03",
+   "TIE fragment. Vector writer for model ID 3. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   113207,
+   "Draw_Model_04",
+   "Probe lower. Vector writer for model ID 4, 5. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   114161,
+   "Draw_Model_06",
+   "Probe upper. Vector writer for model ID 6. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   114817,
+   "Draw_Model_07",
+   "Probe detail. Vector writer for model ID 7. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   114940,
+   "Draw_Model_09",
+   "Probe appendage. Vector writer for model ID 9, 11, 12, 13, 14, 15, 16. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   115036,
+   "Draw_Model_10",
+   "Probe partial appendage. Vector writer for model ID 10. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   115108,
+   "Draw_Model_08",
+   "Transmission ring. Vector writer for model ID 8. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   115271,
+   "Draw_Model_17",
+   "AT-ST. Vector writer for model ID 17. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   115760,
+   "Draw_Model_18",
+   "AT-ST detail. Vector writer for model ID 18. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   115883,
+   "Draw_Model_19",
+   "AT-ST leg. Vector writer for model ID 19. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   116562,
+   "Draw_Model_20",
+   "Vector writer for model ID 20, 22. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   116800,
+   "Draw_Model_21",
+   "Vector writer for model ID 21. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   117020,
+   "Draw_Model_23",
+   "AT-AT. Vector writer for model ID 23. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   117568,
+   "Draw_Model_26",
+   "Vector writer for model ID 26. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   117731,
+   "Draw_Model_24",
+   "AT-AT head. Vector writer for model ID 24. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   118297,
+   "Draw_Model_25",
+   "AT-AT detail. Vector writer for model ID 25. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   118420,
+   "Draw_Model_27",
+   "AT-AT leg. Vector writer for model ID 27. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   118789,
+   "Draw_Model_28",
+   "Vector writer for model ID 28, 29, 30. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   119075,
+   "Draw_Model_31",
+   "Tow cable. Vector writer for model ID 31. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   119507,
+   "Draw_Model_32",
+   "Asteroid. Vector writer for model ID 32, 33, 34. DP switches to $4E for projected point deltas.",
+   "code"
+  ],
+  [
+   120525,
+   "Model_Writer",
+   "35 parallel model entries in decimal ID order.",
+   "table"
+  ],
+  [
+   120595,
+   "Model_VertexCount",
+   "35 parallel model entries in decimal ID order.",
+   "table"
+  ],
+  [
+   120630,
+   "Model_VertexPtr",
+   "35 parallel model entries in decimal ID order.",
+   "table"
+  ],
+  [
+   120700,
+   "Model_ScreenPtr",
+   "35 parallel model entries in decimal ID order.",
+   "table"
+  ],
+  [
+   120770,
+   "Model_Shade",
+   "35 parallel model entries in decimal ID order.",
+   "table"
+  ],
+  [
+   120910,
+   "ESB_ResetModels",
+   "Clear residency flags. Initialise the next model buffer at $5300.",
+   "code"
+  ],
+  [
+   120936,
+   "ESB_LoadModel",
+   "Save model number and enter the shared loader.",
+   "code"
+  ],
+  [
+   120938,
+   "ESB_CopyModel",
+   "Skip resident shapes. Round the vertex count up to an even number, copy six bytes into each eight-byte slot.",
+   "code"
+  ],
+  [
+   121004,
+   "L1_Entry_D8AC",
+   "Destination of the gate at L0:$60BA.",
+   "destination"
+  ],
+  [
+   121020,
+   "L1_ProjectObject",
+   "Coordinate helper shared in structure with Star Wars.",
+   "code"
+  ],
+  [
+   121053,
+   "L1_ProjectVisible",
+   "Object projection helper.",
+   "code"
+  ],
+  [
+   121093,
+   "L1_ProjectNext",
+   "Projection and vector deltas.",
+   "code"
+  ],
+  [
+   121133,
+   "L1_Entry_D92D",
+   "Destination of the gate at L0:$60D2.",
+   "destination"
+  ],
+  [
+   121135,
+   "L1_Entry_D92F",
+   "Destination of the gate at L0:$60D8.",
+   "destination"
+  ],
+  [
+   121327,
+   "L1_Entry_D9EF",
+   "Destination of the gate at L0:$60CC.",
+   "destination"
+  ],
+  [
+   121334,
+   "L1_Entry_D9F6",
+   "Destination of the gate at L0:$60DE.",
+   "destination"
+  ],
+  [
+   121386,
+   "L1_Entry_DA2A",
+   "Destination of the gate at L0:$60EA.",
+   "destination"
+  ],
+  [
+   121388,
+   "L1_Entry_DA2C",
+   "Destination of the gate at L0:$60E4.",
+   "destination"
+  ],
+  [
+   122594,
+   "L1_DrawRoster",
+   "Draw scores and initials.",
+   "code"
+  ],
+  [
+   123059,
+   "L1_ScrollRoster",
+   "Update the visible portion of the board.",
+   "code"
+  ],
+  [
+   123111,
+   "L1_DrawKeys",
+   "Draw the initials targets.",
+   "code"
+  ],
+  [
+   123401,
+   "L1_Entry_E209",
+   "Destination of the gate at L0:$60FC.",
+   "destination"
+  ],
+  [
+   123437,
+   "L1_InsertScore",
+   "Find rank and shift seven-byte rows for a qualifying score.",
+   "code"
+  ],
+  [
+   123547,
+   "L1_ReadInitials",
+   "X addresses current entry, B selects the slot. At three letters start the scan at RUB. SW GETINT $CAF3 uses TFR X,U where ESB uses LEAU ,X. Pointer, slot and key table addresses differ.",
+   "code"
+  ],
+  [
+   123685,
+   "L1_RubCue",
+   "Erase key feedback, command $3B.",
+   "code"
+  ],
+  [
+   123712,
+   "L1_EndCue",
+   "END feedback, command $38.",
+   "code"
+  ],
+  [
+   123744,
+   "L1_LetterCue",
+   "Ordinary character feedback, command $3F.",
+   "code"
+  ],
+  [
+   123764,
+   "Data_KeyCentres",
+   "Signed X,Y pairs. Blank, A through Z, RUB, END.",
+   "table"
+  ],
+  [
+   123880,
+   "L1_RosterHelper",
+   "Target of L0 $610E.",
+   "code"
+  ],
+  [
+   123904,
+   "L1_ValidateRoster",
+   "Mask the Knight bit in byte zero. Check all initials and both nibbles of every BCD byte.",
+   "code"
+  ],
+  [
+   123984,
+   "L1_RepairRoster",
+   "Restore the factory list and write the top ten.",
+   "code"
+  ],
+  [
+   123992,
+   "L1_SaveTopTen",
+   "Copy $4B3F through $4B84 into $4D04 and invoke the persistence path.",
+   "code"
+  ],
+  [
+   124013,
+   "L1_RestoreRoster",
+   "Copy 175 bytes of defaults from $E48E.",
+   "code"
+  ],
+  [
+   124029,
+   "L1_SeedTopTen",
+   "Copy the first ten factory records to the score shadow.",
+   "code"
+  ],
+  [
+   124046,
+   "Data_FactoryRoster",
+   "25 rows. Initials use zero for space and 1 through 26 for letters.",
+   "table"
+  ],
+  [
+   124221,
+   "ESB_ClearDebris",
+   "Clear the life byte of all eight records.",
+   "code"
+  ],
+  [
+   124236,
+   "Data_DebrisHandlers",
+   "Twelve addresses reached by the indexed call at $E85B.",
+   "table"
+  ],
+  [
+   124260,
+   "Dispatch_FragmentModel",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   124284,
+   "L1_Entry_E57C",
+   "Destination of the gate at L0:$618C.",
+   "destination"
+  ],
+  [
+   124295,
+   "L1_Entry_E587",
+   "Destination of the gate at L0:$6192.",
+   "destination"
+  ],
+  [
+   124302,
+   "L1_Entry_E58E",
+   "Destination of the gate at L0:$6198.",
+   "destination"
+  ],
+  [
+   124309,
+   "L1_Entry_E595",
+   "Destination of the gate at L0:$61A4.",
+   "destination"
+  ],
+  [
+   124316,
+   "L1_Entry_E59C",
+   "Destination of the gate at L0:$619E.",
+   "destination"
+  ],
+  [
+   124451,
+   "L1_FragmentVelocity",
+   "Fragment velocity helper.",
+   "code"
+  ],
+  [
+   124547,
+   "L1_SpawnDebris",
+   "Initialise fragment type, lifetime and position.",
+   "code"
+  ],
+  [
+   124696,
+   "BGBKXP",
+   "Inherited name. See the Star Wars comparison for operand differences.",
+   "legacy"
+  ],
+  [
+   124998,
+   "L1_StepDebris",
+   "Iterate $4962 through $49D1 by 14. Index the handler table with twice the type.",
+   "code"
+  ],
+  [
+   125052,
+   "L1_Debris_E87C",
+   "Selected by fragment type via $E54C.",
+   "code"
+  ],
+  [
+   125057,
+   "L1_Debris_E881",
+   "Selected by fragment type via $E54C.",
+   "code"
+  ],
+  [
+   125131,
+   "L1_Debris_E8CB",
+   "Selected by fragment type via $E54C.",
+   "code"
+  ],
+  [
+   125156,
+   "L1_Entry_E8E4",
+   "Destination of the gate at L0:$61B0.",
+   "destination"
+  ],
+  [
+   125292,
+   "FragmentModel_00",
+   "Handler via L1:$E564 at index 0.",
+   "code"
+  ],
+  [
+   125296,
+   "FragmentModel_01",
+   "Handler via L1:$E564 at index 1.",
+   "code"
+  ],
+  [
+   125300,
+   "FragmentModel_02",
+   "Handler via L1:$E564 at index 2.",
+   "code"
+  ],
+  [
+   125304,
+   "FragmentModel_03",
+   "Handler via L1:$E564 at index 3.",
+   "code"
+  ],
+  [
+   125308,
+   "FragmentModel_04",
+   "Handler via L1:$E564 at index 4.",
+   "code"
+  ],
+  [
+   125312,
+   "FragmentModel_05",
+   "Handler via L1:$E564 at index 5.",
+   "code"
+  ],
+  [
+   125316,
+   "FragmentModel_06",
+   "Handler via L1:$E564 at index 6.",
+   "code"
+  ],
+  [
+   125320,
+   "FragmentModel_07",
+   "Handler via L1:$E564 at index 7.",
+   "code"
+  ],
+  [
+   125324,
+   "FragmentModel_08",
+   "Handler via L1:$E564 at index 8.",
+   "code"
+  ],
+  [
+   125328,
+   "FragmentModel_11",
+   "Handler via L1:$E564 at index 11.",
+   "code"
+  ],
+  [
+   125332,
+   "FragmentModel_09",
+   "Handler via L1:$E564 at index 9.",
+   "code"
+  ],
+  [
+   125336,
+   "FragmentModel_10",
+   "Handler via L1:$E564 at index 10.",
+   "code"
+  ],
+  [
+   125362,
+   "Data_DebrisPalette",
+   "Fragment display data.",
+   "table"
+  ],
+  [
+   131058,
+   "L1_Vectors",
+   "6809 exception vectors, big-endian.",
+   "table"
+  ],
+  [
+   164324,
+   "Via_B2_81E4",
+   "Transfer to B1:$9573 B1_AwardLetter.",
+   "gate"
+  ],
+  [
+   164501,
+   "Via_B2_8295",
+   "Transfer to B1:$9063 B1_ProbeFire.",
+   "gate"
+  ],
+  [
+   164771,
+   "Via_B2_83A3",
+   "Transfer to B3:$98E8 B3_Entry_98E8.",
+   "gate"
+  ],
+  [
+   165356,
+   "B2_Entry_85EC",
+   "Destination of the gate at B0:$859E.",
+   "destination"
+  ],
+  [
+   165426,
+   "B2_InitProbes",
+   "Five 26-byte records at $49D2.",
+   "code"
+  ],
+  [
+   165484,
+   "Data_ProbeSeeds",
+   "Five active four-byte records followed by a sixth tuple.",
+   "table"
+  ],
+  [
+   165508,
+   "B2_PlaceProbe",
+   "Select a world boundary using the new random pair.",
+   "code"
+  ],
+  [
+   165575,
+   "B2_Entry_86C7",
+   "Destination of the gate at B0:$825C.",
+   "destination"
+  ],
+  [
+   165756,
+   "B2_AllocateProbe",
+   "Scan from slot zero. Allocate at most one empty probe.",
+   "code"
+  ],
+  [
+   165858,
+   "B2_ProbeAltitude",
+   "Near the target the DECB or INCB result need not be stored.",
+   "code"
+  ],
+  [
+   166003,
+   "Probe_Update",
+   "Probe movement pointers. Early choice uses the low two bits of the phase index.",
+   "table"
+  ],
+  [
+   166027,
+   "Probe_LateChoice",
+   "Probe movement pointers. Early choice uses the low two bits of the phase index.",
+   "table"
+  ],
+  [
+   166047,
+   "Probe_EarlyChoice",
+   "Probe movement pointers. Early choice uses the low two bits of the phase index.",
+   "table"
+  ],
+  [
+   166055,
+   "B2_ChooseProbeState",
+   "Select a motion initializer from the weighted tables.",
+   "code"
+  ],
+  [
+   166133,
+   "B2_ProbeTransition",
+   "Gate a random transition on every fourth frame.",
+   "code"
+  ],
+  [
+   166228,
+   "B2_ProbeTurn",
+   "Mathbox command $86 and Q14 steering in state two.",
+   "code"
+  ],
+  [
+   166285,
+   "B2_ProbeHorizontal",
+   "Horizontal update for the target-driven states.",
+   "code"
+  ],
+  [
+   166354,
+   "Handler_B2_89D2",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   166358,
+   "Handler_B2_89D6",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   166363,
+   "Handler_B2_89DB",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   166379,
+   "Handler_B2_89EB",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   166384,
+   "Handler_B2_89F0",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   166397,
+   "Handler_B2_89FD",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   166402,
+   "B2_ProbeApproach",
+   "Update state two using normalized coordinates.",
+   "code"
+  ],
+  [
+   166462,
+   "B2_ProbeOffset",
+   "Move signed words away from zero by 16.",
+   "code"
+  ],
+  [
+   166495,
+   "Handler_B2_8A5F",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   166590,
+   "Handler_B2_8ABE",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   166663,
+   "Handler_B2_8B07",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   166731,
+   "Handler_B2_8B4B",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   166868,
+   "Handler_B2_8BD4",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   166932,
+   "ESB_ProbeState9",
+   "Normalize coordinates and select state nine.",
+   "code"
+  ],
+  [
+   167010,
+   "Handler_B2_8C62",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   167126,
+   "Handler_B2_8CD6",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   167190,
+   "Handler_B2_8D16",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   167302,
+   "Handler_B2_8D86",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   167336,
+   "Handler_B2_8DA8",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   167378,
+   "Handler_B2_8DD2",
+   "Handler via B2:$888B.",
+   "code"
+  ],
+  [
+   167453,
+   "Handler_B2_8E1D",
+   "Handler via B2:$8873.",
+   "code"
+  ],
+  [
+   167508,
+   "B2_ProbeRelative",
+   "Normalize relative coordinates.",
+   "code"
+  ],
+  [
+   167711,
+   "Dispatch_ProbeJoint",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   167727,
+   "ProbeJoint_07",
+   "Handler via B2:$8F1F at index 7.",
+   "code"
+  ],
+  [
+   167729,
+   "ProbeJoint_00",
+   "Handler via B2:$8F1F at index 0.",
+   "code"
+  ],
+  [
+   167752,
+   "ProbeJoint_02",
+   "Handler via B2:$8F1F at index 2.",
+   "code"
+  ],
+  [
+   167754,
+   "ProbeJoint_01",
+   "Handler via B2:$8F1F at index 1.",
+   "code"
+  ],
+  [
+   167777,
+   "ProbeJoint_03",
+   "Handler via B2:$8F1F at index 3.",
+   "code"
+  ],
+  [
+   167779,
+   "ProbeJoint_04",
+   "Handler via B2:$8F1F at index 4.",
+   "code"
+  ],
+  [
+   167802,
+   "ProbeJoint_06",
+   "Handler via B2:$8F1F at index 6.",
+   "code"
+  ],
+  [
+   167804,
+   "ProbeJoint_05",
+   "Handler via B2:$8F1F at index 5.",
+   "code"
+  ],
+  [
+   167863,
+   "B2_Entry_8FB7",
+   "Destination of the gate at B0:$8196.",
+   "destination"
+  ],
+  [
+   168287,
+   "B2_ProbeCanFire",
+   "Fire eligibility before entering the B1 cannon routine.",
+   "code"
+  ],
+  [
+   168309,
+   "B2_SignalBounds",
+   "Require a visible probe and valid projected coordinates before transmission.",
+   "code"
+  ],
+  [
+   168360,
+   "B2_SignalReload",
+   "n + 4 + high byte of n times PRNG, with n indexed by clamped $4C5D.",
+   "code"
+  ],
+  [
+   168387,
+   "Data_SignalReload",
+   "Reload values indexed by signal difficulty.",
+   "table"
+  ],
+  [
+   168499,
+   "ESB_ProbeMetric",
+   "Measure distance to the retained aim.",
+   "code"
+  ],
+  [
+   168562,
+   "ESB_CompareProbeDepth",
+   "Compare against the current probe depth.",
+   "code"
+  ],
+  [
+   168624,
+   "ESB_CompareSignalDepth",
+   "Check the candidate against the probe depth.",
+   "code"
+  ],
+  [
+   168686,
+   "B2_DestroyProbe",
+   "First kill sends $05. Score 25 or 250 according to quota.",
+   "code"
+  ],
+  [
+   168743,
+   "B2_ProbeBurst",
+   "Command $4E at destruction.",
+   "code"
+  ],
+  [
+   169313,
+   "B2_InitRocks",
+   "Initialise ten records with stride 23. Leaves the six shared shots alone.",
+   "code"
+  ],
+  [
+   169397,
+   "B2_SelectCapacity",
+   "Clamp the rock index at 25, then use the byte table.",
+   "code"
+  ],
+  [
+   169420,
+   "Data_RockCapacity",
+   "26 byte capacity entries, clamped index.",
+   "table"
+  ],
+  [
+   169566,
+   "B2_Entry_965E",
+   "Destination of the gate at B0:$841B.",
+   "destination"
+  ],
+  [
+   169696,
+   "B2_RockLoop",
+   "Iterate active rock records.",
+   "code"
+  ],
+  [
+   169723,
+   "ESB_LaunchInterval",
+   "Add base to the rock index and cap at 44.",
+   "code"
+  ],
+  [
+   169813,
+   "Data_RockDelays",
+   "45 launch interval entries.",
+   "table"
+  ],
+  [
+   169858,
+   "ESB_RotateRock",
+   "Add angular increments to the two orientation bytes.",
+   "code"
+  ],
+  [
+   169877,
+   "Dispatch_RockMotion",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   169936,
+   "RockMotion_00",
+   "Handler via B2:$9795 at index 0.",
+   "code"
+  ],
+  [
+   169940,
+   "RockMotion_01",
+   "Handler via B2:$9795 at index 1.",
+   "code"
+  ],
+  [
+   169944,
+   "RockMotion_02",
+   "Handler via B2:$9795 at index 2.",
+   "code"
+  ],
+  [
+   169996,
+   "RockMotion_03",
+   "Handler via B2:$9795 at index 3.",
+   "code"
+  ],
+  [
+   170092,
+   "RockMotion_05",
+   "Handler via B2:$9795 at index 5.",
+   "code"
+  ],
+  [
+   170188,
+   "RockMotion_06",
+   "Handler via B2:$9795 at index 6.",
+   "code"
+  ],
+  [
+   170284,
+   "RockMotion_04",
+   "Handler via B2:$9795 at index 4.",
+   "code"
+  ],
+  [
+   170371,
+   "B2_RockRoutine",
+   "Secondary rock entry through $8526.",
+   "code"
+  ],
+  [
+   170726,
+   "B2_RockCollision",
+   "Contact with the Falcon takes the damage path.",
+   "code"
+  ],
+  [
+   170756,
+   "B2_PlaceRock",
+   "Two random-pair calls. The previous A feeds the Z coordinate.",
+   "code"
+  ],
+  [
+   171017,
+   "B2_ClearRockTarget",
+   "Laser contact clears the target pointer before sparks.",
+   "code"
+  ],
+  [
+   171030,
+   "B2_Entry_9C16",
+   "Destination of the gate at B0:$8346.",
+   "destination"
+  ],
+  [
+   229860,
+   "Via_B3_81E4",
+   "Transfer to B1:$9573 B1_AwardLetter.",
+   "gate"
+  ],
+  [
+   229920,
+   "Via_B3_8220",
+   "Candidate B3:$89AC after the B3 read at $9540. Requires a Slapstic bus trace.",
+   "gate"
+  ],
+  [
+   230004,
+   "Via_B3_8274",
+   "Transfer to B1:$99F8 B1_Entry_99F8.",
+   "gate"
+  ],
+  [
+   230136,
+   "Via_B3_82F8",
+   "Candidate B3:$9CF2 after the B3 read at $9548. Requires a Slapstic bus trace.",
+   "gate"
+  ],
+  [
+   230214,
+   "Via_B3_8346",
+   "Transfer to B2:$9C16 B2_Entry_9C16.",
+   "gate"
+  ],
+  [
+   230484,
+   "Via_B3_8454",
+   "Transfer to B2:$92EE B2_DestroyProbe.",
+   "gate"
+  ],
+  [
+   230712,
+   "Via_B3_8538",
+   "Transfer to B0:$9003 B0_Entry_9003.",
+   "gate"
+  ],
+  [
+   230778,
+   "Via_B3_857A",
+   "Transfer to B1:$8F16 B1_TieFire.",
+   "gate"
+  ],
+  [
+   230796,
+   "Via_B3_858C",
+   "Transfer to B1:$8E33 B1_DestroyScout.",
+   "gate"
+  ],
+  [
+   230856,
+   "Via_B3_85C8",
+   "Transfer to B1:$9502 B1_InterceptShot.",
+   "gate"
+  ],
+  [
+   230892,
+   "B3_Entry_85EC",
+   "Destination of the gate at B0:$82A7.",
+   "destination"
+  ],
+  [
+   230931,
+   "B3_Entry_8613",
+   "Destination of the gate at B0:$8145.",
+   "destination"
+  ],
+  [
+   231028,
+   "B3_FlyTies",
+   "TIE flight update.",
+   "code"
+  ],
+  [
+   231259,
+   "B3_TieHit",
+   "Project with mathbox command $86. Test both axes and their sum separately.",
+   "code"
+  ],
+  [
+   231470,
+   "B3_TieMotion",
+   "TIE movement helper.",
+   "code"
+  ],
+  [
+   231827,
+   "B3_IntegrateFighter",
+   "Add velocity to three axes. Skip each write on signed overflow.",
+   "code"
+  ],
+  [
+   231852,
+   "B3_TieRecord",
+   "Read the TIE pointer from direct-page offset $AE. Candidate target via B3 $98B1.",
+   "code"
+  ],
+  [
+   231985,
+   "B3_TieScore",
+   "Kill and quota route.",
+   "code"
+  ],
+  [
+   232042,
+   "B3_Entry_8A6A",
+   "Destination of the gate at B0:$8115.",
+   "destination"
+  ],
+  [
+   232083,
+   "B3_TieRetire",
+   "Test far plane and both margins before releasing a fighter.",
+   "code"
+  ],
+  [
+   232378,
+   "ESB_TieSteering",
+   "Check flags before applying the auto-turn.",
+   "code"
+  ],
+  [
+   232421,
+   "B3_TieControls",
+   "Explicit controls override the automatic turn independently on each axis.",
+   "code"
+  ],
+  [
+   232656,
+   "ESB_ReadPatrol",
+   "Decode three-byte movement commands through the pointer at X+13.",
+   "code"
+  ],
+  [
+   232725,
+   "Dispatch_PatrolOpcode",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   232741,
+   "PatrolOpcode_06",
+   "Handler via B3:$8D15 at index 6.",
+   "code"
+  ],
+  [
+   232744,
+   "PatrolOpcode_00",
+   "Handler via B3:$8D15 at index 0.",
+   "code"
+  ],
+  [
+   232778,
+   "PatrolOpcode_01",
+   "Handler via B3:$8D15 at index 1.",
+   "code"
+  ],
+  [
+   232787,
+   "PatrolOpcode_02",
+   "Handler via B3:$8D15 at index 2.",
+   "code"
+  ],
+  [
+   232801,
+   "PatrolOpcode_03",
+   "Handler via B3:$8D15 at index 3.",
+   "code"
+  ],
+  [
+   232809,
+   "PatrolOpcode_04",
+   "Handler via B3:$8D15 at index 4.",
+   "code"
+  ],
+  [
+   232829,
+   "PatrolOpcode_05",
+   "Handler via B3:$8D15 at index 5.",
+   "code"
+  ],
+  [
+   232837,
+   "B3_Reinforcements",
+   "Double the index in B. The top bit drops before ABX.",
+   "code"
+  ],
+  [
+   232999,
+   "B3_TiePatrol",
+   "Patrol entry via $8319.",
+   "code"
+  ],
+  [
+   233245,
+   "Data_PatrolData",
+   "TIE flight script region. Embedded instructions belong to the patrol interpreter.",
+   "table"
+  ],
+  [
+   233257,
+   "Patrol_Order_0",
+   "Maximum valid group index, then formation pointers.",
+   "table"
+  ],
+  [
+   233266,
+   "Patrol_Order_1",
+   "Maximum valid group index, then formation pointers.",
+   "table"
+  ],
+  [
+   233277,
+   "Patrol_Order_2",
+   "Maximum valid group index, then formation pointers.",
+   "table"
+  ],
+  [
+   233292,
+   "Patrol_Order_3",
+   "Maximum valid group index, then formation pointers.",
+   "table"
+  ],
+  [
+   233305,
+   "Patrol_Order_4",
+   "Maximum valid group index, then formation pointers.",
+   "table"
+  ],
+  [
+   233318,
+   "Patrol_Order_5",
+   "Maximum valid group index, then formation pointers.",
+   "table"
+  ],
+  [
+   233331,
+   "Formation_00",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233350,
+   "Formation_01",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233369,
+   "Formation_02",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233388,
+   "Formation_03",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233407,
+   "Formation_04",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233426,
+   "Formation_05",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233445,
+   "Formation_06",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233464,
+   "Formation_07",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233483,
+   "Formation_08",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233502,
+   "Formation_09",
+   "Six-byte ship records ending with a zero byte.",
+   "table"
+  ],
+  [
+   233626,
+   "Patrol_Commands",
+   "Three bytes per command. The script VM at $8CD0 interprets these bytes.",
+   "table"
+  ],
+  [
+   233629,
+   "Patrol_909D",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233662,
+   "Patrol_90BE",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233665,
+   "Patrol_90C1",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233707,
+   "Patrol_90EB",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233710,
+   "Patrol_90EE",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233752,
+   "Patrol_9118",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233776,
+   "Patrol_9130",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233779,
+   "Patrol_9133",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233830,
+   "Patrol_9166",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233833,
+   "Patrol_9169",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233866,
+   "Patrol_918A",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233869,
+   "Patrol_918D",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233893,
+   "Patrol_91A5",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233938,
+   "Patrol_91D2",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233941,
+   "Patrol_91D5",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233974,
+   "Patrol_91F6",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233977,
+   "Patrol_91F9",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   233998,
+   "Patrol_920E",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234001,
+   "Patrol_9211",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234022,
+   "Patrol_9226",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234046,
+   "Patrol_923E",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234049,
+   "Patrol_9241",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234082,
+   "Patrol_9262",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234085,
+   "Patrol_9265",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234133,
+   "Patrol_9295",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234136,
+   "Patrol_9298",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234205,
+   "Patrol_92DD",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234232,
+   "Patrol_92F8",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234250,
+   "Patrol_930A",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234262,
+   "Patrol_9316",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234319,
+   "Patrol_934F",
+   "Patrol command entry.",
+   "script"
+  ],
+  [
+   234561,
+   "B3_TieFlyBy",
+   "Command $06 followed by $35 in the secondary TIE code. Reachability is unconfirmed.",
+   "code"
+  ],
+  [
+   234849,
+   "B3_FireLaser",
+   "Check cancellation and latch aim for the eight-update beam.",
+   "code"
+  ],
+  [
+   234963,
+   "B3_DrawLaser",
+   "Compute the origin from current cockpit coordinates. Keep the accepted endpoint.",
+   "code"
+  ],
+  [
+   235467,
+   "B3_LaserPass",
+   "Entry from the $8184 gate.",
+   "code"
+  ],
+  [
+   235576,
+   "B3_LaserStage",
+   "Entry from the $83F1 gate.",
+   "code"
+  ],
+  [
+   235637,
+   "B3_Select_9875",
+   "Read in the banked window immediately before a short gate. Effective bank needs a bus trace.",
+   "code"
+  ],
+  [
+   235660,
+   "B3_LaserEffect",
+   "Entry from the $84BA gate.",
+   "code"
+  ],
+  [
+   235697,
+   "B3_Select_98B1",
+   "Read in the banked window immediately before a short gate. Effective bank needs a bus trace.",
+   "code"
+  ],
+  [
+   235707,
+   "B3_LaserContact",
+   "Contact path in the beam code.",
+   "code"
+  ],
+  [
+   235725,
+   "B3_RockSparks",
+   "Choose sparks when the contact target has been cleared.",
+   "code"
+  ],
+  [
+   235731,
+   "B3_Entry_98D3",
+   "Destination of the gate at B0:$81AB.",
+   "destination"
+  ],
+  [
+   235752,
+   "B3_Entry_98E8",
+   "Destination of the gate at B0:$83A3.",
+   "destination"
+  ],
+  [
+   235812,
+   "B3_SignalRelative",
+   "Store the launch position relative to the player.",
+   "code"
+  ],
+  [
+   235913,
+   "B3_Entry_9989",
+   "Destination of the gate at B0:$843F.",
+   "destination"
+  ],
+  [
+   235961,
+   "EffectMotion_00",
+   "Handler via B3:$9B65 at index 0.",
+   "code"
+  ],
+  [
+   235974,
+   "EffectMotion_01",
+   "Handler via B3:$9B65 at index 1.",
+   "code"
+  ],
+  [
+   236003,
+   "B3_SignalTail",
+   "Copy XYZ triples backwards to propagate the signal along the chain.",
+   "code"
+  ],
+  [
+   236070,
+   "B3_SignalMove",
+   "Add signed XYZ motion to the leading point.",
+   "code"
+  ],
+  [
+   236098,
+   "EffectMotion_02",
+   "Handler via B3:$9B65 at index 2.",
+   "code"
+  ],
+  [
+   236179,
+   "EffectMotion_03",
+   "Handler via B3:$9B65 at index 3.",
+   "code"
+  ],
+  [
+   236256,
+   "B3_SignalDrift",
+   "Stop horizontal drift at the signed boundary.",
+   "code"
+  ],
+  [
+   236389,
+   "Dispatch_EffectMotion",
+   "Indexed 6809 handler pointers, in selector order.",
+   "table"
+  ],
+  [
+   236397,
+   "B3_Entry_9B6D",
+   "Destination of the gate at B0:$8466.",
+   "destination"
+  ],
+  [
+   236650,
+   "Data_RingScales",
+   "AVG scale words along the five rings.",
+   "table"
+  ],
+  [
+   236660,
+   "B3_TargetDepth",
+   "Reject a candidate behind the existing depth.",
+   "code"
+  ],
+  [
+   236786,
+   "ESB_SignalImpact",
+   "Candidate transmission impact after B3 $9875. Uses $4C0B, tests the remaining slots and sends $44 then $3B.",
+   "code"
+  ]
+ ],
+ "source": "a16dee9294fc1246b8983edb79a67749980903f815e92cab71544f624a739f1c",
+ "listing": "1bdc20c145b59d8595d7410b2b83900317cc8dae5fe3f5ff125680ae8dac0b00"
+}

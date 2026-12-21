@@ -1,0 +1,83 @@
+﻿ID,L0 stub,L1 stub,Board word,Media,Native status,Event,Previous audit references,Direct calls in this listing
+$01,L0:$C4E0,L1:$6536,$FBF3,OGG,No reference found,,,
+$02,L0:$C4E5,L1:$653B,$DC05,OGG,No reference found,,,
+$03,L0:$C4EA,L1:$6540,$D937,OGG,Mapped,"AT-AT body aim check 20, bank 0 $8F51",B0 $8F5B,B0:$8F5B
+$04,L0:$C4EF,L1:$6545,$D93F,OGG,Mapped,Hoth one shield left,L0 $ACB6,L0:$ACB6
+$05,L0:$C4F4,L1:$654A,$D947,OGG,Mapped,First probe destroyed this game,B2 $92F3,B2:$92F3
+$06,L0:$C4F9,L1:$654F,$D94F,OGG,Mapped,TIE enters pass-by range,"B2 $9441, B3 $86E3, B3 $9441","B2:$9441, B3:$86E3, B3:$9441"
+$07,L0:$C4FE,L1:$6554,$D957,OGG,Mapped,JEDI award except third letter,B1 $95C3,B1:$95C3
+$08,L0:$C503,L1:$6559,$D95F,OGG,Mapped,"Full transmission, second wave or later random pick","L0 $6D0A, table $6CED",L0:$6D0A
+$09,L0:$C508,L1:$655E,$D967,OGG,Mapped,First missed cable with stock remaining,B0 $9641,B0:$9641
+$0A,L0:$C50D,L1:$6563,$D96F,OGG,Mapped,First credit and exit update 50,"L0 $62ED, L0 $7212","L0:$62ED, L0:$7212"
+$0B,L0:$C512,L1:$6568,$DA5A,Control,No reference found,Null speech queue entry,,
+$0C,L0:$C517,L1:$656D,$D977,OGG,Mapped,Wave tally entry,L0 $723B,L0:$723B
+$0D,L0:$C51C,L1:$6572,$D981,OGG,Mapped,Start selection,L0 $6780,L0:$6780
+$0E,L0:$C521,L1:$6577,$D989,OGG,Mapped,Odd wave probe entry,L0 $6BFF,L0:$6BFF
+$0F,L0:$C526,L1:$657C,$D991,OGG,Mapped,Even wave probe entry,L0 $6BFA,L0:$6BFA
+$10,L0:$C52B,L1:$6581,$D999,OGG,Mapped,"Full transmission, third wave or later random pick","L0 $6D13, table $6CEF",L0:$6D13
+$11,L0:$C530,L1:$6586,$D9A1,OGG,Mapped,"Full transmission, later random pick",table $6CF1,
+$12,L0:$C535,L1:$658B,$D9A9,OGG,Mapped,Odd wave generator loss,B1 $9C4B,B1:$9C4B
+$13,L0:$C53A,L1:$6590,$DA7F,Control,Mapped,Skip pending speech at warnings and defeat,"L0 $6CF3, L0 $72E4, L0 $731F, L0 $735A, L0 $73AA, L0 $73FC, L0 $7434, L0 $ACA0, L0 $ACB3, B1 $94BA, B1 $94C6, B1 $94DA","L0:$6CF3, L0:$72E4, L0:$731F, L0:$735A, L0:$73AA, L0:$73FC, L0:$7434, L0:$ACA0, L0:$ACB3, B1:$94BA, B1:$94C6, B1:$94DA"
+$14,L0:$C53F,L1:$6595,$D9B1,OGG,Mapped,Three letters held,B1 $95BE,B1:$95BE
+$15,L0:$C544,L1:$659A,$D9B9,OGG,Mapped,Even wave generator loss,B1 $9C50,B1:$9C50
+$16,L0:$C549,L1:$659F,$D9C1,OGG,Mapped,"Full transmission, first wave or later random pick","L0 $6D01, table $6CEB",L0:$6D01
+$17,L0:$C54E,L1:$65A4,$D9C9,OGG,Mapped,First generator damage before cable use,B1 $9C3C,B1:$9C3C
+$18,L0:$C553,L1:$65A9,$D9D1,OGG,Mapped,Walker entry,L0 $6E3D,L0:$6E3D
+$19,L0:$C558,L1:$65AE,$D9D9,OGG,Mapped,Repeat Hoth projectile impact,B1 $94E4,B1:$94E4
+$1A,L0:$C55D,L1:$65B3,$D9E1,OGG,Mapped,Hoth defeat,"L0 $7308, L0 $7343, L0 $741D","L0:$7308, L0:$7343, L0:$741D"
+$1B,L0:$C562,L1:$65B8,$D9E9,OGG,Mapped,Space defeat,"L0 $7393, L0 $73E5","L0:$7393, L0:$73E5"
+$1C,L0:$C567,L1:$65BD,$D9F1,OGG,Mapped,Wave one asteroid entry,L0 $7126,L0:$7126
+$1D,L0:$C56C,L1:$65C2,$D9F9,OGG,Mapped,First TIE impact warning,B1 $94BD,B1:$94BD
+$1E,L0:$C571,L1:$65C7,$DA01,OGG,Mapped,Post-game Hoth branch at $7491,L0 $7491,L0:$7491
+$1F,L0:$C576,L1:$65CC,$DA0A,OGG,Mapped,"Later odd wave asteroid entry, second cue",L0 $7132,L0:$7132
+$20,L0:$C57B,L1:$65D1,$DA12,OGG,Mapped,End asteroid launches,L0 $71AF,L0:$71AF
+$21,L0:$C580,L1:$65D6,$DA1A,OGG,Mapped,Space zero shields,L0 $ACA3,L0:$ACA3
+$22,L0:$C585,L1:$65DB,$DA22,OGG,Mapped,"Later odd wave asteroid entry, first cue",L0 $712F,L0:$712F
+$23,L0:$C58A,L1:$65E0,$DA2A,OGG,Mapped,Hideout evacuation,L0 $6F0E,L0:$6F0E
+$24,L0:$C58F,L1:$65E5,$DA32,OGG,Mapped,Falcon entry,L0 $6FB1,L0:$6FB1
+$25,L0:$C594,L1:$65EA,$DA3A,OGG,Mapped,"Phase 3 surviving projectile hit at $94C9, conditional test only",B1 $94C9,B1:$94C9
+$26,L0:$C599,L1:$65EF,$DA42,OGG,Mapped,Even wave asteroid entry,L0 $7137,L0:$7137
+$27,L0:$C59E,L1:$65F4,$DA4A,OGG,Mapped,Repeat space impact warning,B1 $94E9,B1:$94E9
+$28,L0:$C5A3,L1:$65F9,$DA52,OGG,No reference found,,,
+$29,L0:$C5A8,L1:$65FE,$DCCB,OGG,Mapped,Asteroid music,"L0 $711E, table $6441",L0:$711E
+$2A,L0:$C5AD,L1:$6603,$DBE4,OGG,Mapped,JEDI set complete,"B1 $95E5, table $643B",B1:$95E5
+$2B,L0:$C5B2,L1:$6608,$DC26,OGG,Mapped,Walker music,"L0 $6E3A, table $6443",L0:$6E3A
+$2C,L0:$C5B7,L1:$660D,$DC68,OGG,Mapped,Falcon music,L0 $6FBD,L0:$6FBD
+$2D,L0:$C5BC,L1:$6612,$DBC3,OGG,No reference found,,,
+$2E,L0:$C5C1,L1:$6617,$DC89,OGG,Mapped,Probe music,"L0 $6BF0, table $643F",L0:$6BF0
+$2F,L0:$C5C6,L1:$661C,$DD0D,OGG,Mapped,Executor flyby,L0 $6991,L0:$6991
+$30,L0:$C5CB,L1:$6621,$DCEC,OGG,Mapped,Post-game branch at $7494,L0 $7494,L0:$7494
+$31,L0:$C5D0,L1:$6626,$DCAA,OGG,Mapped,Initials entry,"L0 $74B6, table $643D",L0:$74B6
+$32,L0:$C5D5,L1:$662B,$FBD0,OGG,Mapped,Walker proximity,"B0 $914F, B1 $89AA","B0:$914F, B1:$89AA"
+$33,L0:$C5DA,L1:$6630,$FBC2,OGG,Mapped,Final generator loss,B1 $9C28,B1:$9C28
+$34,L0:$C5DF,L1:$6635,$FBEC,OGG,No reference found,,,
+$35,L0:$C5E4,L1:$663A,$FB91,OGG,Mapped,TIE approach,"B2 $9444, B3 $86E6, B3 $9444","B2:$9444, B3:$86E6, B3:$9444"
+$36,L0:$C5E9,L1:$663F,$FB98,Control,Mapped,TIE flyby stop,B3 $8A3D,B3:$8A3D
+$37,L0:$C5EE,L1:$6644,$FBA6,OGG,No reference found,,,
+$38,L0:$C5F3,L1:$6649,$FBDE,OGG,Mapped,Confirm END on roster,L1 $E340,L1:$E340
+$39,L0:$C5F8,L1:$664E,$FBC9,OGG,Mapped,TIE receding,"B2 $9462, B3 $8704, B3 $9462","B3:$8704, B3:$9462"
+$3A,L0:$C5FD,L1:$6653,$FB9F,OGG,Mapped,Impact and shield loss,"L0 $AC90, B1 $94FE, B2 $9AF3","L0:$AC90, B1:$94FE, B2:$9AF3"
+$3B,L0:$C602,L1:$6658,$FBD7,OGG,Mapped,Projectile or transmission interception and RUB,"L1 $E325, B1 $9527, B3 $9D23","B1:$9527, L1:$E325, B3:$9D23"
+$3C,L0:$C607,L1:$665D,$FBBB,OGG,Mapped,ST and TIE destruction,"B1 $8E75, B3 $8A2D, B3 $8A33","B1:$8E75, B3:$8A2D, B3:$8A33"
+$3D,L0:$C60C,L1:$6662,$FBAD,OGG,Mapped,Probe and TIE cannon,"B1 $8F82, B1 $90C6","B1:$8F82, B1:$90C6"
+$3E,L0:$C611,L1:$6667,$FBB4,Control,Mapped,Cannon mask stop,B1 $9524,B1:$9524
+$3F,L0:$C616,L1:$666C,$FB8A,OGG,Mapped,Falcon laser and initials selection,"L1 $E360, B3 $95BA","L1:$E360, B3:$95BA"
+$40,L0:$C61B,L1:$6671,$FBE5,OGG,No reference found,,,
+$41,L0:$C620,L1:$6676,$FBFA,OGG,Mapped,Walker cannon,"B1 $8FEE, B1 $905A","B1:$8FEE, B1:$905A"
+$42,L0:$C625,L1:$667B,$FC01,OGG,No reference found,,,
+$43,L0:$C62A,L1:$6680,$FC08,OGG,Mapped,Transmission launched,B3 $995A,B3:$995A
+$44,L0:$C62F,L1:$6685,$FC0F,Control,Mapped,Last transmission intercepted,B3 $9D20,B3:$9D20
+$45,L0:$C634,L1:$668A,$FC16,OGG,Mapped,Evacuation effect,L0 $6F11,L0:$6F11
+$46,L0:$C639,L1:$668F,$FC1D,OGG,Mapped,Transmission received,B1 $9A02,B1:$9A02
+$47,L0:$C63E,L1:$6694,$FC24,OGG,Mapped,Executor flyby effect,L0 $6994,L0:$6994
+$48,L0:$C643,L1:$6699,$FC2B,OGG,Mapped,Generator damage,B1 $9C2D,B1:$9C2D
+$49,L0:$C648,L1:$669E,$FC32,OGG,Mapped,Rock contact,B2 $9AF6,B2:$9AF6
+$4A,L0:$C64D,L1:$66A3,$FC39,OGG,Mapped,Falcon escape,L0 $71D4,L0:$71D4
+$4B,L0:$C652,L1:$66A8,$FC40,OGG,Mapped,Cable launched,B0 $95BA,B0:$95BA
+$4C,L0:$C657,L1:$66AD,$FC47,OGG,Mapped,Trick flying,L0 $B649,L0:$B649
+$4D,L0:$C65C,L1:$66B2,$FC4E,OGG,Mapped,Hoth laser,B3 $95B5,B3:$95B5
+$4E,L0:$C661,L1:$66B7,$FC55,OGG,Mapped,Probe destruction,B2 $9327,B2:$9327
+$4F,L0:$C666,L1:$66BC,$FC5C,OGG,Mapped,Cable contact,B0 $9927,B0:$9927
+$50,L0:$C66B,L1:$66C1,$FC63,OGG,Mapped,JEDI timer warning,B1 $963F,B1:$963F
+$51,L0:$C670,L1:$66C6,$FC71,OGG,Mapped,AT-AT destruction,B0 $904A,B0:$904A
+$52,L0:$C675,L1:$66CB,$9CA7,Outside capture,Main call verified,JEDI countdown underflow. Sound CPU table word at $FFF0 is $9CA7. Audible effect unresolved.,B1 $962A,B1:$962A
